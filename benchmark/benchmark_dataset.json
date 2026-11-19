@@ -1,0 +1,3874 @@
+[
+  {
+    "benchmark_id": "BENCH-001",
+    "task_type": "single_prediction",
+    "query": "Is VMRC-LCD sensitive to Alisertib?",
+    "query_template": "Is {cell} sensitive to {drug}?",
+    "cell_line": {
+      "cell_line_name": "VMRC-LCD",
+      "model_id": "SIDM00320",
+      "cosmic_id": 713869,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "VMRC-LCD",
+      "key_genomic_drivers": [
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)",
+        "PIK3CA (VAF=1.0)",
+        "CDK4 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive lung adenocarcinoma with co-mutant STK11/TP53/PIK3CA and CDK4 amplification, driving dependency on mitotic regulators.",
+      "sensitive_drug_key": "alisertib",
+      "sensitive_drug_id": 1051,
+      "sensitive_ln_ic50": -1.0755,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 3.8022
+    },
+    "drug_1": {
+      "canonical_name": "Alisertib",
+      "generic_synonym": "MLN8237",
+      "pubchem_cid": 24771867,
+      "chembl_id": "CHEMBL483158",
+      "drug_id": 1051,
+      "smiles": "COC1=C(C(=CC=C1)F)C2=NCC3=CN=C(N=C3C4=C2C=C(C=C4)Cl)NC5=CC(=C(C=C5)C(=O)O)OC",
+      "moa": "Selective Aurora kinase A (AURKA) inhibitor causing mitotic spindle disruption, G2/M arrest, and apoptosis",
+      "therapeutic_class": "Aurora Kinase A Inhibitor",
+      "primary_target": "AURKA",
+      "representation_type": "name",
+      "representation_value": "Alisertib"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "VMRC-LCD",
+      "target_drugs": [
+        "Alisertib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Assess sensitivity of CDK4-amplified LUAD cell line VMRC-LCD to Aurora kinase A inhibitor Alisertib.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -1.0755,
+      "primary_target": "AURKA",
+      "moa": "Selective Aurora kinase A (AURKA) inhibitor causing mitotic spindle disruption, G2/M arrest, and apoptosis"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-002",
+    "task_type": "single_prediction",
+    "query": "Predict the anti-cancer drug response for the SIDM00320- MLN8237 pair.",
+    "query_template": "Predict the anti-cancer drug response for the {cell}- {drug} pair.",
+    "cell_line": {
+      "cell_line_name": "VMRC-LCD",
+      "model_id": "SIDM00320",
+      "cosmic_id": 713869,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00320",
+      "key_genomic_drivers": [
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)",
+        "PIK3CA (VAF=1.0)",
+        "CDK4 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive lung adenocarcinoma with co-mutant STK11/TP53/PIK3CA and CDK4 amplification, driving dependency on mitotic regulators.",
+      "sensitive_drug_key": "alisertib",
+      "sensitive_drug_id": 1051,
+      "sensitive_ln_ic50": -1.0755,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 3.8022
+    },
+    "drug_1": {
+      "canonical_name": "Alisertib",
+      "generic_synonym": "MLN8237",
+      "pubchem_cid": 24771867,
+      "chembl_id": "CHEMBL483158",
+      "drug_id": 1051,
+      "smiles": "COC1=C(C(=CC=C1)F)C2=NCC3=CN=C(N=C3C4=C2C=C(C=C4)Cl)NC5=CC(=C(C=C5)C(=O)O)OC",
+      "moa": "Selective Aurora kinase A (AURKA) inhibitor causing mitotic spindle disruption, G2/M arrest, and apoptosis",
+      "therapeutic_class": "Aurora Kinase A Inhibitor",
+      "primary_target": "AURKA",
+      "representation_type": "synonym",
+      "representation_value": "MLN8237"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "VMRC-LCD",
+      "target_drugs": [
+        "Alisertib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Predict response of SIDM00320 to MLN8237 (Alisertib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -1.0755,
+      "primary_target": "AURKA",
+      "moa": "Selective Aurora kinase A (AURKA) inhibitor causing mitotic spindle disruption, G2/M arrest, and apoptosis"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-003",
+    "task_type": "single_prediction",
+    "query": "Why is 713869 resistant to CID 387447?",
+    "query_template": "Why is {cell} resistant to {drug}?",
+    "cell_line": {
+      "cell_line_name": "VMRC-LCD",
+      "model_id": "SIDM00320",
+      "cosmic_id": 713869,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "713869",
+      "key_genomic_drivers": [
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)",
+        "PIK3CA (VAF=1.0)",
+        "CDK4 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive lung adenocarcinoma with co-mutant STK11/TP53/PIK3CA and CDK4 amplification, driving dependency on mitotic regulators.",
+      "sensitive_drug_key": "alisertib",
+      "sensitive_drug_id": 1051,
+      "sensitive_ln_ic50": -1.0755,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 3.8022
+    },
+    "drug_1": {
+      "canonical_name": "Bortezomib",
+      "generic_synonym": "Velcade",
+      "pubchem_cid": 387447,
+      "chembl_id": "CHEMBL325041",
+      "drug_id": 1191,
+      "smiles": "B([C@H](CC(C)C)NC(=O)[C@H](CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression",
+      "therapeutic_class": "26S Proteasome Inhibitor",
+      "primary_target": "PSMB5",
+      "representation_type": "pubchem_id",
+      "representation_value": "CID 387447"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "VMRC-LCD",
+      "target_drugs": [
+        "Bortezomib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Investigate marked resistance of COSMIC 713869 to proteasome inhibitor CID 387447 (Bortezomib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 3.8022,
+      "primary_target": "PSMB5",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-004",
+    "task_type": "single_prediction",
+    "query": "How does VMRC-LCD respond to CHEMBL325041?",
+    "query_template": "How does {cell} respond to {drug}?",
+    "cell_line": {
+      "cell_line_name": "VMRC-LCD",
+      "model_id": "SIDM00320",
+      "cosmic_id": 713869,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "VMRC-LCD",
+      "key_genomic_drivers": [
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)",
+        "PIK3CA (VAF=1.0)",
+        "CDK4 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive lung adenocarcinoma with co-mutant STK11/TP53/PIK3CA and CDK4 amplification, driving dependency on mitotic regulators.",
+      "sensitive_drug_key": "alisertib",
+      "sensitive_drug_id": 1051,
+      "sensitive_ln_ic50": -1.0755,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 3.8022
+    },
+    "drug_1": {
+      "canonical_name": "Bortezomib",
+      "generic_synonym": "Velcade",
+      "pubchem_cid": 387447,
+      "chembl_id": "CHEMBL325041",
+      "drug_id": 1191,
+      "smiles": "B([C@H](CC(C)C)NC(=O)[C@H](CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression",
+      "therapeutic_class": "26S Proteasome Inhibitor",
+      "primary_target": "PSMB5",
+      "representation_type": "chembl_id",
+      "representation_value": "CHEMBL325041"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "VMRC-LCD",
+      "target_drugs": [
+        "Bortezomib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Evaluate response of VMRC-LCD to CHEMBL325041 (Bortezomib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 3.8022,
+      "primary_target": "PSMB5",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-005",
+    "task_type": "single_prediction",
+    "query": "Is SW1573 sensitive to CN1C=C(C2=CC=CC=C21)/C=C\\3/C4=C(C=CC=N4)NC3=O?",
+    "query_template": "Is {cell} sensitive to {drug}?",
+    "cell_line": {
+      "cell_line_name": "SW1573",
+      "model_id": "SIDM01163",
+      "cosmic_id": 724878,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "SW1573",
+      "key_genomic_drivers": [
+        "KRAS G12C (VAF=0.85)",
+        "CTNNB1 (VAF=0.64)",
+        "ATM (VAF=0.53)",
+        "CDKN2A (-2)",
+        "SMAD4 (-2)"
+      ],
+      "biological_context": "Canonical KRAS G12C mutant LUAD line; downstream MAPK activation bypasses EGFR/HER2 blockade causing intrinsic Lapatinib resistance.",
+      "sensitive_drug_key": "gw441756",
+      "sensitive_drug_id": 1023,
+      "sensitive_ln_ic50": -0.9119,
+      "resistant_drug_key": "lapatinib",
+      "resistant_drug_id": 1558,
+      "resistant_ln_ic50": 2.8884
+    },
+    "drug_1": {
+      "canonical_name": "GW441756",
+      "generic_synonym": "GW-441756",
+      "pubchem_cid": 73755109,
+      "chembl_id": "CHEMBL5308477",
+      "drug_id": 1023,
+      "smiles": "CN1C=C(C2=CC=CC=C21)/C=C\\3/C4=C(C=CC=N4)NC3=O",
+      "moa": "Potent and selective ATP-competitive inhibitor of TrkA (NTRK1) receptor tyrosine kinase",
+      "therapeutic_class": "TrkA Inhibitor",
+      "primary_target": "NTRK1",
+      "representation_type": "smiles",
+      "representation_value": "CN1C=C(C2=CC=CC=C21)/C=C\\3/C4=C(C=CC=N4)NC3=O"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "SW1573",
+      "target_drugs": [
+        "GW441756"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Assess sensitivity of KRAS-mutant SW1573 to the raw SMILES structure of TrkA inhibitor GW441756.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -0.9119,
+      "primary_target": "NTRK1",
+      "moa": "Potent and selective ATP-competitive inhibitor of TrkA (NTRK1) receptor tyrosine kinase"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-006",
+    "task_type": "single_prediction",
+    "query": "Explain the response of SIDM01163 to GW441756.",
+    "query_template": "Explain the response of {cell} to {drug}.",
+    "cell_line": {
+      "cell_line_name": "SW1573",
+      "model_id": "SIDM01163",
+      "cosmic_id": 724878,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM01163",
+      "key_genomic_drivers": [
+        "KRAS G12C (VAF=0.85)",
+        "CTNNB1 (VAF=0.64)",
+        "ATM (VAF=0.53)",
+        "CDKN2A (-2)",
+        "SMAD4 (-2)"
+      ],
+      "biological_context": "Canonical KRAS G12C mutant LUAD line; downstream MAPK activation bypasses EGFR/HER2 blockade causing intrinsic Lapatinib resistance.",
+      "sensitive_drug_key": "gw441756",
+      "sensitive_drug_id": 1023,
+      "sensitive_ln_ic50": -0.9119,
+      "resistant_drug_key": "lapatinib",
+      "resistant_drug_id": 1558,
+      "resistant_ln_ic50": 2.8884
+    },
+    "drug_1": {
+      "canonical_name": "GW441756",
+      "generic_synonym": "GW-441756",
+      "pubchem_cid": 73755109,
+      "chembl_id": "CHEMBL5308477",
+      "drug_id": 1023,
+      "smiles": "CN1C=C(C2=CC=CC=C21)/C=C\\3/C4=C(C=CC=N4)NC3=O",
+      "moa": "Potent and selective ATP-competitive inhibitor of TrkA (NTRK1) receptor tyrosine kinase",
+      "therapeutic_class": "TrkA Inhibitor",
+      "primary_target": "NTRK1",
+      "representation_type": "name",
+      "representation_value": "GW441756"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "SW1573",
+      "target_drugs": [
+        "GW441756"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Explain the response of KRAS G12C model SIDM01163 to GW441756.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -0.9119,
+      "primary_target": "NTRK1",
+      "moa": "Potent and selective ATP-competitive inhibitor of TrkA (NTRK1) receptor tyrosine kinase"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-007",
+    "task_type": "single_prediction",
+    "query": "Why is 724878 resistant to Lapatinib?",
+    "query_template": "Why is {cell} resistant to {drug}?",
+    "cell_line": {
+      "cell_line_name": "SW1573",
+      "model_id": "SIDM01163",
+      "cosmic_id": 724878,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "724878",
+      "key_genomic_drivers": [
+        "KRAS G12C (VAF=0.85)",
+        "CTNNB1 (VAF=0.64)",
+        "ATM (VAF=0.53)",
+        "CDKN2A (-2)",
+        "SMAD4 (-2)"
+      ],
+      "biological_context": "Canonical KRAS G12C mutant LUAD line; downstream MAPK activation bypasses EGFR/HER2 blockade causing intrinsic Lapatinib resistance.",
+      "sensitive_drug_key": "gw441756",
+      "sensitive_drug_id": 1023,
+      "sensitive_ln_ic50": -0.9119,
+      "resistant_drug_key": "lapatinib",
+      "resistant_drug_id": 1558,
+      "resistant_ln_ic50": 2.8884
+    },
+    "drug_1": {
+      "canonical_name": "Lapatinib",
+      "generic_synonym": "Tykerb",
+      "pubchem_cid": 208908,
+      "chembl_id": "CHEMBL554",
+      "drug_id": 1558,
+      "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+      "moa": "Dual reversible tyrosine kinase inhibitor of EGFR (HER1) and ERBB2 (HER2)",
+      "therapeutic_class": "Dual EGFR/HER2 Inhibitor",
+      "primary_target": "EGFR, ERBB2",
+      "representation_type": "name",
+      "representation_value": "Lapatinib"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "SW1573",
+      "target_drugs": [
+        "Lapatinib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Explain why KRAS-mutant COSMIC 724878 is resistant to EGFR/HER2 dual inhibitor Lapatinib.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 2.8884,
+      "primary_target": "EGFR, ERBB2",
+      "moa": "Dual reversible tyrosine kinase inhibitor of EGFR (HER1) and ERBB2 (HER2)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-008",
+    "task_type": "single_prediction",
+    "query": "How does SW1573 respond to Tykerb?",
+    "query_template": "How does {cell} respond to {drug}?",
+    "cell_line": {
+      "cell_line_name": "SW1573",
+      "model_id": "SIDM01163",
+      "cosmic_id": 724878,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "SW1573",
+      "key_genomic_drivers": [
+        "KRAS G12C (VAF=0.85)",
+        "CTNNB1 (VAF=0.64)",
+        "ATM (VAF=0.53)",
+        "CDKN2A (-2)",
+        "SMAD4 (-2)"
+      ],
+      "biological_context": "Canonical KRAS G12C mutant LUAD line; downstream MAPK activation bypasses EGFR/HER2 blockade causing intrinsic Lapatinib resistance.",
+      "sensitive_drug_key": "gw441756",
+      "sensitive_drug_id": 1023,
+      "sensitive_ln_ic50": -0.9119,
+      "resistant_drug_key": "lapatinib",
+      "resistant_drug_id": 1558,
+      "resistant_ln_ic50": 2.8884
+    },
+    "drug_1": {
+      "canonical_name": "Lapatinib",
+      "generic_synonym": "Tykerb",
+      "pubchem_cid": 208908,
+      "chembl_id": "CHEMBL554",
+      "drug_id": 1558,
+      "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+      "moa": "Dual reversible tyrosine kinase inhibitor of EGFR (HER1) and ERBB2 (HER2)",
+      "therapeutic_class": "Dual EGFR/HER2 Inhibitor",
+      "primary_target": "EGFR, ERBB2",
+      "representation_type": "synonym",
+      "representation_value": "Tykerb"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "SW1573",
+      "target_drugs": [
+        "Lapatinib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Analyze response of SW1573 to Tykerb (Lapatinib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 2.8884,
+      "primary_target": "EGFR, ERBB2",
+      "moa": "Dual reversible tyrosine kinase inhibitor of EGFR (HER1) and ERBB2 (HER2)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-009",
+    "task_type": "single_prediction",
+    "query": "Is KNS-62 sensitive to Uprosertib?",
+    "query_template": "Is {cell} sensitive to {drug}?",
+    "cell_line": {
+      "cell_line_name": "KNS-62",
+      "model_id": "SIDM00606",
+      "cosmic_id": 753569,
+      "tissue": "lung",
+      "cancer_type": "LUSC",
+      "representation_type": "name",
+      "representation_value": "KNS-62",
+      "key_genomic_drivers": [
+        "ATM (VAF=1.0)",
+        "CDKN2A (VAF=1.0)",
+        "RB1 (VAF=1.0)",
+        "EGFR (+2)",
+        "PIK3CA (+2)"
+      ],
+      "biological_context": "Squamous lung carcinoma with high-level PIK3CA amplification driving hyperactive Akt survival signaling and marked sensitivity to Uprosertib.",
+      "sensitive_drug_key": "uprosertib",
+      "sensitive_drug_id": 1553,
+      "sensitive_ln_ic50": -1.729,
+      "resistant_drug_key": "sabutoclax",
+      "resistant_drug_id": 1849,
+      "resistant_ln_ic50": 1.9488
+    },
+    "drug_1": {
+      "canonical_name": "Uprosertib",
+      "generic_synonym": "GSK2141795",
+      "pubchem_cid": 51042438,
+      "chembl_id": "CHEMBL3137336",
+      "drug_id": 1553,
+      "smiles": "CN1C(=C(C=N1)Cl)C2=C(OC(=C2)C(=O)N[C@@H](CC3=CC(=C(C=C3)F)F)CN)Cl",
+      "moa": "Potent, ATP-competitive pan-Akt (Akt1/Akt2/Akt3) kinase inhibitor blocking downstream survival and mTOR signaling",
+      "therapeutic_class": "Pan-Akt Kinase Inhibitor",
+      "primary_target": "AKT1, AKT2, AKT3",
+      "representation_type": "name",
+      "representation_value": "Uprosertib"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "KNS-62",
+      "target_drugs": [
+        "Uprosertib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Test sensitivity of PIK3CA-amplified LUSC model KNS-62 to pan-Akt inhibitor Uprosertib.",
+      "cancer_type": "LUSC",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -1.729,
+      "primary_target": "AKT1, AKT2, AKT3",
+      "moa": "Potent, ATP-competitive pan-Akt (Akt1/Akt2/Akt3) kinase inhibitor blocking downstream survival and mTOR signaling"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-010",
+    "task_type": "single_prediction",
+    "query": "Predict the anti-cancer drug response for the SIDM00606- CHEMBL3137336 pair.",
+    "query_template": "Predict the anti-cancer drug response for the {cell}- {drug} pair.",
+    "cell_line": {
+      "cell_line_name": "KNS-62",
+      "model_id": "SIDM00606",
+      "cosmic_id": 753569,
+      "tissue": "lung",
+      "cancer_type": "LUSC",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00606",
+      "key_genomic_drivers": [
+        "ATM (VAF=1.0)",
+        "CDKN2A (VAF=1.0)",
+        "RB1 (VAF=1.0)",
+        "EGFR (+2)",
+        "PIK3CA (+2)"
+      ],
+      "biological_context": "Squamous lung carcinoma with high-level PIK3CA amplification driving hyperactive Akt survival signaling and marked sensitivity to Uprosertib.",
+      "sensitive_drug_key": "uprosertib",
+      "sensitive_drug_id": 1553,
+      "sensitive_ln_ic50": -1.729,
+      "resistant_drug_key": "sabutoclax",
+      "resistant_drug_id": 1849,
+      "resistant_ln_ic50": 1.9488
+    },
+    "drug_1": {
+      "canonical_name": "Uprosertib",
+      "generic_synonym": "GSK2141795",
+      "pubchem_cid": 51042438,
+      "chembl_id": "CHEMBL3137336",
+      "drug_id": 1553,
+      "smiles": "CN1C(=C(C=N1)Cl)C2=C(OC(=C2)C(=O)N[C@@H](CC3=CC(=C(C=C3)F)F)CN)Cl",
+      "moa": "Potent, ATP-competitive pan-Akt (Akt1/Akt2/Akt3) kinase inhibitor blocking downstream survival and mTOR signaling",
+      "therapeutic_class": "Pan-Akt Kinase Inhibitor",
+      "primary_target": "AKT1, AKT2, AKT3",
+      "representation_type": "chembl_id",
+      "representation_value": "CHEMBL3137336"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "KNS-62",
+      "target_drugs": [
+        "Uprosertib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Predict response of SIDM00606 to CHEMBL3137336 (Uprosertib).",
+      "cancer_type": "LUSC",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -1.729,
+      "primary_target": "AKT1, AKT2, AKT3",
+      "moa": "Potent, ATP-competitive pan-Akt (Akt1/Akt2/Akt3) kinase inhibitor blocking downstream survival and mTOR signaling"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-011",
+    "task_type": "single_prediction",
+    "query": "Why is 753569 resistant to BI-97C1?",
+    "query_template": "Why is {cell} resistant to {drug}?",
+    "cell_line": {
+      "cell_line_name": "KNS-62",
+      "model_id": "SIDM00606",
+      "cosmic_id": 753569,
+      "tissue": "lung",
+      "cancer_type": "LUSC",
+      "representation_type": "cosmic_id",
+      "representation_value": "753569",
+      "key_genomic_drivers": [
+        "ATM (VAF=1.0)",
+        "CDKN2A (VAF=1.0)",
+        "RB1 (VAF=1.0)",
+        "EGFR (+2)",
+        "PIK3CA (+2)"
+      ],
+      "biological_context": "Squamous lung carcinoma with high-level PIK3CA amplification driving hyperactive Akt survival signaling and marked sensitivity to Uprosertib.",
+      "sensitive_drug_key": "uprosertib",
+      "sensitive_drug_id": 1553,
+      "sensitive_ln_ic50": -1.729,
+      "resistant_drug_key": "sabutoclax",
+      "resistant_drug_id": 1849,
+      "resistant_ln_ic50": 1.9488
+    },
+    "drug_1": {
+      "canonical_name": "Sabutoclax",
+      "generic_synonym": "BI-97C1",
+      "pubchem_cid": 46236925,
+      "chembl_id": "CHEMBL6150362",
+      "drug_id": 1849,
+      "smiles": "CC1=CC2=C(C(=C(C=C2C(=C1C3=C(C4=CC(=C(C(=C4C=C3C)C(=O)NC[C@H](C)C5=CC=CC=C5)O)O)O)O)O)O)C(=O)NC[C@H](C)C6=CC=CC=C6",
+      "moa": "Pan-Bcl-2 family protein antagonist (inhibits Bcl-2, Bcl-xL, Mcl-1, and Bfl-1), activating mitochondrial apoptosis",
+      "therapeutic_class": "Pan-Bcl-2 Family Antagonist",
+      "primary_target": "BCL2, BCL2L1, MCL1",
+      "representation_type": "synonym",
+      "representation_value": "BI-97C1"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "KNS-62",
+      "target_drugs": [
+        "Sabutoclax"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Investigate why squamous line COSMIC 753569 exhibits resistance to pan-Bcl-2 antagonist BI-97C1.",
+      "cancer_type": "LUSC",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 1.9488,
+      "primary_target": "BCL2, BCL2L1, MCL1",
+      "moa": "Pan-Bcl-2 family protein antagonist (inhibits Bcl-2, Bcl-xL, Mcl-1, and Bfl-1), activating mitochondrial apoptosis"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-012",
+    "task_type": "single_prediction",
+    "query": "Explain the response of KNS-62 to CID 46236925.",
+    "query_template": "Explain the response of {cell} to {drug}.",
+    "cell_line": {
+      "cell_line_name": "KNS-62",
+      "model_id": "SIDM00606",
+      "cosmic_id": 753569,
+      "tissue": "lung",
+      "cancer_type": "LUSC",
+      "representation_type": "name",
+      "representation_value": "KNS-62",
+      "key_genomic_drivers": [
+        "ATM (VAF=1.0)",
+        "CDKN2A (VAF=1.0)",
+        "RB1 (VAF=1.0)",
+        "EGFR (+2)",
+        "PIK3CA (+2)"
+      ],
+      "biological_context": "Squamous lung carcinoma with high-level PIK3CA amplification driving hyperactive Akt survival signaling and marked sensitivity to Uprosertib.",
+      "sensitive_drug_key": "uprosertib",
+      "sensitive_drug_id": 1553,
+      "sensitive_ln_ic50": -1.729,
+      "resistant_drug_key": "sabutoclax",
+      "resistant_drug_id": 1849,
+      "resistant_ln_ic50": 1.9488
+    },
+    "drug_1": {
+      "canonical_name": "Sabutoclax",
+      "generic_synonym": "BI-97C1",
+      "pubchem_cid": 46236925,
+      "chembl_id": "CHEMBL6150362",
+      "drug_id": 1849,
+      "smiles": "CC1=CC2=C(C(=C(C=C2C(=C1C3=C(C4=CC(=C(C(=C4C=C3C)C(=O)NC[C@H](C)C5=CC=CC=C5)O)O)O)O)O)O)C(=O)NC[C@H](C)C6=CC=CC=C6",
+      "moa": "Pan-Bcl-2 family protein antagonist (inhibits Bcl-2, Bcl-xL, Mcl-1, and Bfl-1), activating mitochondrial apoptosis",
+      "therapeutic_class": "Pan-Bcl-2 Family Antagonist",
+      "primary_target": "BCL2, BCL2L1, MCL1",
+      "representation_type": "pubchem_id",
+      "representation_value": "CID 46236925"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "KNS-62",
+      "target_drugs": [
+        "Sabutoclax"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Profile response of KNS-62 to pan-Bcl-2 inhibitor CID 46236925 (Sabutoclax).",
+      "cancer_type": "LUSC",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 1.9488,
+      "primary_target": "BCL2, BCL2L1, MCL1",
+      "moa": "Pan-Bcl-2 family protein antagonist (inhibits Bcl-2, Bcl-xL, Mcl-1, and Bfl-1), activating mitochondrial apoptosis"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-013",
+    "task_type": "single_prediction",
+    "query": "Is LC-2-ad sensitive to Jakafi?",
+    "query_template": "Is {cell} sensitive to {drug}?",
+    "cell_line": {
+      "cell_line_name": "LC-2-ad",
+      "model_id": "SIDM00297",
+      "cosmic_id": 907786,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "LC-2-ad",
+      "key_genomic_drivers": [
+        "CCDC6-RET (fusion)",
+        "ATM (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "MYC (+2)",
+        "EGFR (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "CCDC6-RET fusion-driven LUAD with concurrent JAK2 alteration, conferring pathway vulnerability to Ruxolitinib over antimetabolites.",
+      "sensitive_drug_key": "ruxolitinib",
+      "sensitive_drug_id": 1507,
+      "sensitive_ln_ic50": -1.6773,
+      "resistant_drug_key": "methotrexate",
+      "resistant_drug_id": 1008,
+      "resistant_ln_ic50": 0.9595
+    },
+    "drug_1": {
+      "canonical_name": "Ruxolitinib",
+      "generic_synonym": "Jakafi",
+      "pubchem_cid": 25126798,
+      "chembl_id": "CHEMBL1789941",
+      "drug_id": 1507,
+      "smiles": "C1CCC(C1)[C@@H](CC#N)N2C=C(C=N2)C3=C4C=CNC4=NC=N3",
+      "moa": "Selective Janus kinase 1 and 2 (JAK1/JAK2) inhibitor, suppressing STAT3/STAT5 phosphorylation and signaling",
+      "therapeutic_class": "JAK1/JAK2 Inhibitor",
+      "primary_target": "JAK1, JAK2",
+      "representation_type": "synonym",
+      "representation_value": "Jakafi"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "LC-2-ad",
+      "target_drugs": [
+        "Ruxolitinib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Assess sensitivity of CCDC6-RET rearranged LC-2-ad with JAK2 alteration to Jakafi (Ruxolitinib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -1.6773,
+      "primary_target": "JAK1, JAK2",
+      "moa": "Selective Janus kinase 1 and 2 (JAK1/JAK2) inhibitor, suppressing STAT3/STAT5 phosphorylation and signaling"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-014",
+    "task_type": "single_prediction",
+    "query": "How does SIDM00297 respond to C1CCC(C1)[C@@H](CC#N)N2C=C(C=N2)C3=C4C=CNC4=NC=N3?",
+    "query_template": "How does {cell} respond to {drug}?",
+    "cell_line": {
+      "cell_line_name": "LC-2-ad",
+      "model_id": "SIDM00297",
+      "cosmic_id": 907786,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00297",
+      "key_genomic_drivers": [
+        "CCDC6-RET (fusion)",
+        "ATM (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "MYC (+2)",
+        "EGFR (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "CCDC6-RET fusion-driven LUAD with concurrent JAK2 alteration, conferring pathway vulnerability to Ruxolitinib over antimetabolites.",
+      "sensitive_drug_key": "ruxolitinib",
+      "sensitive_drug_id": 1507,
+      "sensitive_ln_ic50": -1.6773,
+      "resistant_drug_key": "methotrexate",
+      "resistant_drug_id": 1008,
+      "resistant_ln_ic50": 0.9595
+    },
+    "drug_1": {
+      "canonical_name": "Ruxolitinib",
+      "generic_synonym": "Jakafi",
+      "pubchem_cid": 25126798,
+      "chembl_id": "CHEMBL1789941",
+      "drug_id": 1507,
+      "smiles": "C1CCC(C1)[C@@H](CC#N)N2C=C(C=N2)C3=C4C=CNC4=NC=N3",
+      "moa": "Selective Janus kinase 1 and 2 (JAK1/JAK2) inhibitor, suppressing STAT3/STAT5 phosphorylation and signaling",
+      "therapeutic_class": "JAK1/JAK2 Inhibitor",
+      "primary_target": "JAK1, JAK2",
+      "representation_type": "smiles",
+      "representation_value": "C1CCC(C1)[C@@H](CC#N)N2C=C(C=N2)C3=C4C=CNC4=NC=N3"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "LC-2-ad",
+      "target_drugs": [
+        "Ruxolitinib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Evaluate response of RET-fusion model SIDM00297 to raw SMILES string of Ruxolitinib.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -1.6773,
+      "primary_target": "JAK1, JAK2",
+      "moa": "Selective Janus kinase 1 and 2 (JAK1/JAK2) inhibitor, suppressing STAT3/STAT5 phosphorylation and signaling"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-015",
+    "task_type": "single_prediction",
+    "query": "Why is 907786 resistant to Methotrexate?",
+    "query_template": "Why is {cell} resistant to {drug}?",
+    "cell_line": {
+      "cell_line_name": "LC-2-ad",
+      "model_id": "SIDM00297",
+      "cosmic_id": 907786,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "907786",
+      "key_genomic_drivers": [
+        "CCDC6-RET (fusion)",
+        "ATM (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "MYC (+2)",
+        "EGFR (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "CCDC6-RET fusion-driven LUAD with concurrent JAK2 alteration, conferring pathway vulnerability to Ruxolitinib over antimetabolites.",
+      "sensitive_drug_key": "ruxolitinib",
+      "sensitive_drug_id": 1507,
+      "sensitive_ln_ic50": -1.6773,
+      "resistant_drug_key": "methotrexate",
+      "resistant_drug_id": 1008,
+      "resistant_ln_ic50": 0.9595
+    },
+    "drug_1": {
+      "canonical_name": "Methotrexate",
+      "generic_synonym": "Rheumatrex",
+      "pubchem_cid": 126941,
+      "chembl_id": "CHEMBL34259",
+      "drug_id": 1008,
+      "smiles": "CN(CC1=CN=C2C(=N1)C(=NC(=N2)N)N)C3=CC=C(C=C3)C(=O)N[C@@H](CCC(=O)O)C(=O)O",
+      "moa": "Inhibition of dihydrofolate reductase (DHFR), depleting tetrahydrofolates and blocking de novo purine/thymidylate synthesis",
+      "therapeutic_class": "Antifolate Antimetabolite",
+      "primary_target": "DHFR",
+      "representation_type": "name",
+      "representation_value": "Methotrexate"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "LC-2-ad",
+      "target_drugs": [
+        "Methotrexate"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Explain relative resistance of COSMIC 907786 to antifolate antimetabolite Methotrexate.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 0.9595,
+      "primary_target": "DHFR",
+      "moa": "Inhibition of dihydrofolate reductase (DHFR), depleting tetrahydrofolates and blocking de novo purine/thymidylate synthesis"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-016",
+    "task_type": "single_prediction",
+    "query": "Predict the anti-cancer drug response for the LC-2-ad- CHEMBL34259 pair.",
+    "query_template": "Predict the anti-cancer drug response for the {cell}- {drug} pair.",
+    "cell_line": {
+      "cell_line_name": "LC-2-ad",
+      "model_id": "SIDM00297",
+      "cosmic_id": 907786,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "LC-2-ad",
+      "key_genomic_drivers": [
+        "CCDC6-RET (fusion)",
+        "ATM (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "MYC (+2)",
+        "EGFR (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "CCDC6-RET fusion-driven LUAD with concurrent JAK2 alteration, conferring pathway vulnerability to Ruxolitinib over antimetabolites.",
+      "sensitive_drug_key": "ruxolitinib",
+      "sensitive_drug_id": 1507,
+      "sensitive_ln_ic50": -1.6773,
+      "resistant_drug_key": "methotrexate",
+      "resistant_drug_id": 1008,
+      "resistant_ln_ic50": 0.9595
+    },
+    "drug_1": {
+      "canonical_name": "Methotrexate",
+      "generic_synonym": "Rheumatrex",
+      "pubchem_cid": 126941,
+      "chembl_id": "CHEMBL34259",
+      "drug_id": 1008,
+      "smiles": "CN(CC1=CN=C2C(=N1)C(=NC(=N2)N)N)C3=CC=C(C=C3)C(=O)N[C@@H](CCC(=O)O)C(=O)O",
+      "moa": "Inhibition of dihydrofolate reductase (DHFR), depleting tetrahydrofolates and blocking de novo purine/thymidylate synthesis",
+      "therapeutic_class": "Antifolate Antimetabolite",
+      "primary_target": "DHFR",
+      "representation_type": "chembl_id",
+      "representation_value": "CHEMBL34259"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "LC-2-ad",
+      "target_drugs": [
+        "Methotrexate"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Predict anti-cancer response of LC-2-ad to CHEMBL34259 (Methotrexate).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 0.9595,
+      "primary_target": "DHFR",
+      "moa": "Inhibition of dihydrofolate reductase (DHFR), depleting tetrahydrofolates and blocking de novo purine/thymidylate synthesis"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-017",
+    "task_type": "single_prediction",
+    "query": "Predict the anti-cancer drug response for the NCI-H1993- Savolitinib pair.",
+    "query_template": "Predict the anti-cancer drug response for the {cell}- {drug} pair.",
+    "cell_line": {
+      "cell_line_name": "NCI-H1993",
+      "model_id": "SIDM00758",
+      "cosmic_id": 908476,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "NCI-H1993",
+      "key_genomic_drivers": [
+        "MET (+2)",
+        "CDK4 (+2)",
+        "ATM (+2)",
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)"
+      ],
+      "biological_context": "Gold-standard high-level MET amplified lung adenocarcinoma with constitutive MET activation, exhibiting profound sensitivity to Savolitinib.",
+      "sensitive_drug_key": "savolitinib",
+      "sensitive_drug_id": 1936,
+      "sensitive_ln_ic50": -5.2236,
+      "resistant_drug_key": "wiki4",
+      "resistant_drug_id": 1940,
+      "resistant_ln_ic50": 1.5319
+    },
+    "drug_1": {
+      "canonical_name": "Savolitinib",
+      "generic_synonym": "Orpathys",
+      "pubchem_cid": 68289010,
+      "chembl_id": "CHEMBL3334567",
+      "drug_id": 1936,
+      "smiles": "C[C@@H](C1=CN2C=CN=C2C=C1)N3C4=NC(=CN=C4N=N3)C5=CN(N=C5)C",
+      "moa": "Potent and selective ATP-competitive small-molecule inhibitor of MET receptor tyrosine kinase",
+      "therapeutic_class": "Selective MET Inhibitor",
+      "primary_target": "MET",
+      "representation_type": "name",
+      "representation_value": "Savolitinib"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "NCI-H1993",
+      "target_drugs": [
+        "Savolitinib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Evaluate profound therapeutic response of MET-amplified NCI-H1993 to selective MET inhibitor Savolitinib.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -5.2236,
+      "primary_target": "MET",
+      "moa": "Potent and selective ATP-competitive small-molecule inhibitor of MET receptor tyrosine kinase"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-018",
+    "task_type": "single_prediction",
+    "query": "Is SIDM00758 sensitive to CHEMBL3334567?",
+    "query_template": "Is {cell} sensitive to {drug}?",
+    "cell_line": {
+      "cell_line_name": "NCI-H1993",
+      "model_id": "SIDM00758",
+      "cosmic_id": 908476,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00758",
+      "key_genomic_drivers": [
+        "MET (+2)",
+        "CDK4 (+2)",
+        "ATM (+2)",
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)"
+      ],
+      "biological_context": "Gold-standard high-level MET amplified lung adenocarcinoma with constitutive MET activation, exhibiting profound sensitivity to Savolitinib.",
+      "sensitive_drug_key": "savolitinib",
+      "sensitive_drug_id": 1936,
+      "sensitive_ln_ic50": -5.2236,
+      "resistant_drug_key": "wiki4",
+      "resistant_drug_id": 1940,
+      "resistant_ln_ic50": 1.5319
+    },
+    "drug_1": {
+      "canonical_name": "Savolitinib",
+      "generic_synonym": "Orpathys",
+      "pubchem_cid": 68289010,
+      "chembl_id": "CHEMBL3334567",
+      "drug_id": 1936,
+      "smiles": "C[C@@H](C1=CN2C=CN=C2C=C1)N3C4=NC(=CN=C4N=N3)C5=CN(N=C5)C",
+      "moa": "Potent and selective ATP-competitive small-molecule inhibitor of MET receptor tyrosine kinase",
+      "therapeutic_class": "Selective MET Inhibitor",
+      "primary_target": "MET",
+      "representation_type": "chembl_id",
+      "representation_value": "CHEMBL3334567"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "NCI-H1993",
+      "target_drugs": [
+        "Savolitinib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Determine whether MET-driven model SIDM00758 is highly sensitive to CHEMBL3334567.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -5.2236,
+      "primary_target": "MET",
+      "moa": "Potent and selective ATP-competitive small-molecule inhibitor of MET receptor tyrosine kinase"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-019",
+    "task_type": "single_prediction",
+    "query": "Why is 908476 resistant to CID 2984337?",
+    "query_template": "Why is {cell} resistant to {drug}?",
+    "cell_line": {
+      "cell_line_name": "NCI-H1993",
+      "model_id": "SIDM00758",
+      "cosmic_id": 908476,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "908476",
+      "key_genomic_drivers": [
+        "MET (+2)",
+        "CDK4 (+2)",
+        "ATM (+2)",
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)"
+      ],
+      "biological_context": "Gold-standard high-level MET amplified lung adenocarcinoma with constitutive MET activation, exhibiting profound sensitivity to Savolitinib.",
+      "sensitive_drug_key": "savolitinib",
+      "sensitive_drug_id": 1936,
+      "sensitive_ln_ic50": -5.2236,
+      "resistant_drug_key": "wiki4",
+      "resistant_drug_id": 1940,
+      "resistant_ln_ic50": 1.5319
+    },
+    "drug_1": {
+      "canonical_name": "WIKI4",
+      "generic_synonym": "WIKI-4",
+      "pubchem_cid": 2984337,
+      "chembl_id": "CHEMBL4303453",
+      "drug_id": 1940,
+      "smiles": "COC1=CC=C(C=C1)N2C(=NN=C2SCCCN3C(=O)C4=CC=CC5=C4C(=CC=C5)C3=O)C6=CC=NC=C6",
+      "moa": "Selective inhibitor of tankyrase 1 and 2 (TNKS1/2), preventing AXIN degradation and suppressing Wnt/beta-catenin signaling",
+      "therapeutic_class": "Tankyrase / Wnt Inhibitor",
+      "primary_target": "TNKS1, TNKS2",
+      "representation_type": "pubchem_id",
+      "representation_value": "CID 2984337"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "NCI-H1993",
+      "target_drugs": [
+        "WIKI4"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Examine why MET-amplified COSMIC 908476 is resistant to tankyrase inhibitor CID 2984337 (WIKI4).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 1.5319,
+      "primary_target": "TNKS1, TNKS2",
+      "moa": "Selective inhibitor of tankyrase 1 and 2 (TNKS1/2), preventing AXIN degradation and suppressing Wnt/beta-catenin signaling"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-020",
+    "task_type": "single_prediction",
+    "query": "Explain the response of NCI-H1993 to WIKI-4.",
+    "query_template": "Explain the response of {cell} to {drug}.",
+    "cell_line": {
+      "cell_line_name": "NCI-H1993",
+      "model_id": "SIDM00758",
+      "cosmic_id": 908476,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "NCI-H1993",
+      "key_genomic_drivers": [
+        "MET (+2)",
+        "CDK4 (+2)",
+        "ATM (+2)",
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)"
+      ],
+      "biological_context": "Gold-standard high-level MET amplified lung adenocarcinoma with constitutive MET activation, exhibiting profound sensitivity to Savolitinib.",
+      "sensitive_drug_key": "savolitinib",
+      "sensitive_drug_id": 1936,
+      "sensitive_ln_ic50": -5.2236,
+      "resistant_drug_key": "wiki4",
+      "resistant_drug_id": 1940,
+      "resistant_ln_ic50": 1.5319
+    },
+    "drug_1": {
+      "canonical_name": "WIKI4",
+      "generic_synonym": "WIKI-4",
+      "pubchem_cid": 2984337,
+      "chembl_id": "CHEMBL4303453",
+      "drug_id": 1940,
+      "smiles": "COC1=CC=C(C=C1)N2C(=NN=C2SCCCN3C(=O)C4=CC=CC5=C4C(=CC=C5)C3=O)C6=CC=NC=C6",
+      "moa": "Selective inhibitor of tankyrase 1 and 2 (TNKS1/2), preventing AXIN degradation and suppressing Wnt/beta-catenin signaling",
+      "therapeutic_class": "Tankyrase / Wnt Inhibitor",
+      "primary_target": "TNKS1, TNKS2",
+      "representation_type": "synonym",
+      "representation_value": "WIKI-4"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "NCI-H1993",
+      "target_drugs": [
+        "WIKI4"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Explain lack of therapeutic efficacy of WIKI-4 in MET-dependent NCI-H1993.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 1.5319,
+      "primary_target": "TNKS1, TNKS2",
+      "moa": "Selective inhibitor of tankyrase 1 and 2 (TNKS1/2), preventing AXIN degradation and suppressing Wnt/beta-catenin signaling"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-021",
+    "task_type": "single_prediction",
+    "query": "Is NCI-H3122 sensitive to Xalkori?",
+    "query_template": "Is {cell} sensitive to {drug}?",
+    "cell_line": {
+      "cell_line_name": "NCI-H3122",
+      "model_id": "SIDM00137",
+      "cosmic_id": 1240190,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "NCI-H3122",
+      "key_genomic_drivers": [
+        "EML4-ALK variant 1 (fusion)",
+        "ATM (VAF=1.0)",
+        "TP53 (VAF=0.99)",
+        "NF1 (VAF=0.97)",
+        "AKT1 (+1)"
+      ],
+      "biological_context": "Benchmark EML4-ALK rearranged lung adenocarcinoma displaying canonical clinical sensitivity to frontline ALK inhibitor Crizotinib.",
+      "sensitive_drug_key": "crizotinib",
+      "sensitive_drug_id": 1083,
+      "sensitive_ln_ic50": -1.9777,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 1.8609
+    },
+    "drug_1": {
+      "canonical_name": "Crizotinib",
+      "generic_synonym": "Xalkori",
+      "pubchem_cid": 11626560,
+      "chembl_id": "CHEMBL601719",
+      "drug_id": 1083,
+      "smiles": "C[C@H](C1=C(C=CC(=C1Cl)F)Cl)OC2=C(N=CC(=C2)C3=CN(N=C3)C4CCNCC4)N",
+      "moa": "Reversible ATP-competitive inhibitor of ALK, MET, and ROS1 receptor tyrosine kinases",
+      "therapeutic_class": "ALK/MET/ROS1 Inhibitor",
+      "primary_target": "ALK, MET, ROS1",
+      "representation_type": "synonym",
+      "representation_value": "Xalkori"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "NCI-H3122",
+      "target_drugs": [
+        "Crizotinib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Assess high clinical sensitivity of EML4-ALK fusion line NCI-H3122 to Xalkori (Crizotinib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -1.9777,
+      "primary_target": "ALK, MET, ROS1",
+      "moa": "Reversible ATP-competitive inhibitor of ALK, MET, and ROS1 receptor tyrosine kinases"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-022",
+    "task_type": "single_prediction",
+    "query": "How does SIDM00137 respond to CID 11626560?",
+    "query_template": "How does {cell} respond to {drug}?",
+    "cell_line": {
+      "cell_line_name": "NCI-H3122",
+      "model_id": "SIDM00137",
+      "cosmic_id": 1240190,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00137",
+      "key_genomic_drivers": [
+        "EML4-ALK variant 1 (fusion)",
+        "ATM (VAF=1.0)",
+        "TP53 (VAF=0.99)",
+        "NF1 (VAF=0.97)",
+        "AKT1 (+1)"
+      ],
+      "biological_context": "Benchmark EML4-ALK rearranged lung adenocarcinoma displaying canonical clinical sensitivity to frontline ALK inhibitor Crizotinib.",
+      "sensitive_drug_key": "crizotinib",
+      "sensitive_drug_id": 1083,
+      "sensitive_ln_ic50": -1.9777,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 1.8609
+    },
+    "drug_1": {
+      "canonical_name": "Crizotinib",
+      "generic_synonym": "Xalkori",
+      "pubchem_cid": 11626560,
+      "chembl_id": "CHEMBL601719",
+      "drug_id": 1083,
+      "smiles": "C[C@H](C1=C(C=CC(=C1Cl)F)Cl)OC2=C(N=CC(=C2)C3=CN(N=C3)C4CCNCC4)N",
+      "moa": "Reversible ATP-competitive inhibitor of ALK, MET, and ROS1 receptor tyrosine kinases",
+      "therapeutic_class": "ALK/MET/ROS1 Inhibitor",
+      "primary_target": "ALK, MET, ROS1",
+      "representation_type": "pubchem_id",
+      "representation_value": "CID 11626560"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "NCI-H3122",
+      "target_drugs": [
+        "Crizotinib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Evaluate response of ALK-rearranged SIDM00137 to CID 11626560 (Crizotinib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -1.9777,
+      "primary_target": "ALK, MET, ROS1",
+      "moa": "Reversible ATP-competitive inhibitor of ALK, MET, and ROS1 receptor tyrosine kinases"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-023",
+    "task_type": "single_prediction",
+    "query": "Why is 1240190 resistant to Bortezomib?",
+    "query_template": "Why is {cell} resistant to {drug}?",
+    "cell_line": {
+      "cell_line_name": "NCI-H3122",
+      "model_id": "SIDM00137",
+      "cosmic_id": 1240190,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "1240190",
+      "key_genomic_drivers": [
+        "EML4-ALK variant 1 (fusion)",
+        "ATM (VAF=1.0)",
+        "TP53 (VAF=0.99)",
+        "NF1 (VAF=0.97)",
+        "AKT1 (+1)"
+      ],
+      "biological_context": "Benchmark EML4-ALK rearranged lung adenocarcinoma displaying canonical clinical sensitivity to frontline ALK inhibitor Crizotinib.",
+      "sensitive_drug_key": "crizotinib",
+      "sensitive_drug_id": 1083,
+      "sensitive_ln_ic50": -1.9777,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 1.8609
+    },
+    "drug_1": {
+      "canonical_name": "Bortezomib",
+      "generic_synonym": "Velcade",
+      "pubchem_cid": 387447,
+      "chembl_id": "CHEMBL325041",
+      "drug_id": 1191,
+      "smiles": "B([C@H](CC(C)C)NC(=O)[C@H](CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression",
+      "therapeutic_class": "26S Proteasome Inhibitor",
+      "primary_target": "PSMB5",
+      "representation_type": "name",
+      "representation_value": "Bortezomib"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "NCI-H3122",
+      "target_drugs": [
+        "Bortezomib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Explain why ALK-dependent line COSMIC 1240190 shows relative resistance to proteasome inhibitor Bortezomib.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 1.8609,
+      "primary_target": "PSMB5",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-024",
+    "task_type": "single_prediction",
+    "query": "Predict the anti-cancer drug response for the NCI-H3122- B([C@H](CC(C)C)NC(=O)[C@H](CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O pair.",
+    "query_template": "Predict the anti-cancer drug response for the {cell}- {drug} pair.",
+    "cell_line": {
+      "cell_line_name": "NCI-H3122",
+      "model_id": "SIDM00137",
+      "cosmic_id": 1240190,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "NCI-H3122",
+      "key_genomic_drivers": [
+        "EML4-ALK variant 1 (fusion)",
+        "ATM (VAF=1.0)",
+        "TP53 (VAF=0.99)",
+        "NF1 (VAF=0.97)",
+        "AKT1 (+1)"
+      ],
+      "biological_context": "Benchmark EML4-ALK rearranged lung adenocarcinoma displaying canonical clinical sensitivity to frontline ALK inhibitor Crizotinib.",
+      "sensitive_drug_key": "crizotinib",
+      "sensitive_drug_id": 1083,
+      "sensitive_ln_ic50": -1.9777,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 1.8609
+    },
+    "drug_1": {
+      "canonical_name": "Bortezomib",
+      "generic_synonym": "Velcade",
+      "pubchem_cid": 387447,
+      "chembl_id": "CHEMBL325041",
+      "drug_id": 1191,
+      "smiles": "B([C@H](CC(C)C)NC(=O)[C@H](CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression",
+      "therapeutic_class": "26S Proteasome Inhibitor",
+      "primary_target": "PSMB5",
+      "representation_type": "smiles",
+      "representation_value": "B([C@H](CC(C)C)NC(=O)[C@H](CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "NCI-H3122",
+      "target_drugs": [
+        "Bortezomib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Predict response of NCI-H3122 to raw chemical SMILES of Bortezomib.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 1.8609,
+      "primary_target": "PSMB5",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-025",
+    "task_type": "single_prediction",
+    "query": "Is EMC-BAC-1 sensitive to EPZ5676?",
+    "query_template": "Is {cell} sensitive to {drug}?",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-1",
+      "model_id": "SIDM00048",
+      "cosmic_id": 1503369,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "EMC-BAC-1",
+      "key_genomic_drivers": [
+        "TSC2 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "CDK4 (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "LUAD model with STK11/TSC2 inactivation and chromatin state alterations, demonstrating heightened response to DOT1L inhibitor EPZ5676.",
+      "sensitive_drug_key": "epz5676",
+      "sensitive_drug_id": 1563,
+      "sensitive_ln_ic50": -2.7886,
+      "resistant_drug_key": "bx795",
+      "resistant_drug_id": 1037,
+      "resistant_ln_ic50": 1.8433
+    },
+    "drug_1": {
+      "canonical_name": "EPZ5676",
+      "generic_synonym": "Pinometostat",
+      "pubchem_cid": 57345410,
+      "chembl_id": "CHEMBL3414626",
+      "drug_id": 1563,
+      "smiles": "CC(C)N(C[C@@H]1[C@H]([C@H]([C@@H](O1)N2C=NC3=C(N=CN=C32)N)O)O)C4CC(C4)CCC5=NC6=C(N5)C=C(C=C6)C(C)(C)C",
+      "moa": "Selective S-adenosylmethionine (SAM)-competitive inhibitor of DOT1L histone H3K79 methyltransferase",
+      "therapeutic_class": "DOT1L Methyltransferase Inhibitor",
+      "primary_target": "DOT1L",
+      "representation_type": "name",
+      "representation_value": "EPZ5676"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "EMC-BAC-1",
+      "target_drugs": [
+        "EPZ5676"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Assess potent sensitivity of STK11/TSC2 mutant EMC-BAC-1 to DOT1L methyltransferase inhibitor EPZ5676.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -2.7886,
+      "primary_target": "DOT1L",
+      "moa": "Selective S-adenosylmethionine (SAM)-competitive inhibitor of DOT1L histone H3K79 methyltransferase"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-026",
+    "task_type": "single_prediction",
+    "query": "Explain the response of SIDM00048 to Pinometostat.",
+    "query_template": "Explain the response of {cell} to {drug}.",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-1",
+      "model_id": "SIDM00048",
+      "cosmic_id": 1503369,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00048",
+      "key_genomic_drivers": [
+        "TSC2 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "CDK4 (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "LUAD model with STK11/TSC2 inactivation and chromatin state alterations, demonstrating heightened response to DOT1L inhibitor EPZ5676.",
+      "sensitive_drug_key": "epz5676",
+      "sensitive_drug_id": 1563,
+      "sensitive_ln_ic50": -2.7886,
+      "resistant_drug_key": "bx795",
+      "resistant_drug_id": 1037,
+      "resistant_ln_ic50": 1.8433
+    },
+    "drug_1": {
+      "canonical_name": "EPZ5676",
+      "generic_synonym": "Pinometostat",
+      "pubchem_cid": 57345410,
+      "chembl_id": "CHEMBL3414626",
+      "drug_id": 1563,
+      "smiles": "CC(C)N(C[C@@H]1[C@H]([C@H]([C@@H](O1)N2C=NC3=C(N=CN=C32)N)O)O)C4CC(C4)CCC5=NC6=C(N5)C=C(C=C6)C(C)(C)C",
+      "moa": "Selective S-adenosylmethionine (SAM)-competitive inhibitor of DOT1L histone H3K79 methyltransferase",
+      "therapeutic_class": "DOT1L Methyltransferase Inhibitor",
+      "primary_target": "DOT1L",
+      "representation_type": "synonym",
+      "representation_value": "Pinometostat"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "EMC-BAC-1",
+      "target_drugs": [
+        "EPZ5676"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Explain response of LUAD model SIDM00048 to Pinometostat (EPZ5676).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -2.7886,
+      "primary_target": "DOT1L",
+      "moa": "Selective S-adenosylmethionine (SAM)-competitive inhibitor of DOT1L histone H3K79 methyltransferase"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-027",
+    "task_type": "single_prediction",
+    "query": "Why is 1503369 resistant to BX795?",
+    "query_template": "Why is {cell} resistant to {drug}?",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-1",
+      "model_id": "SIDM00048",
+      "cosmic_id": 1503369,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "1503369",
+      "key_genomic_drivers": [
+        "TSC2 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "CDK4 (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "LUAD model with STK11/TSC2 inactivation and chromatin state alterations, demonstrating heightened response to DOT1L inhibitor EPZ5676.",
+      "sensitive_drug_key": "epz5676",
+      "sensitive_drug_id": 1563,
+      "sensitive_ln_ic50": -2.7886,
+      "resistant_drug_key": "bx795",
+      "resistant_drug_id": 1037,
+      "resistant_ln_ic50": 1.8433
+    },
+    "drug_1": {
+      "canonical_name": "BX795",
+      "generic_synonym": "BX-795",
+      "pubchem_cid": 10077147,
+      "chembl_id": "CHEMBL577784",
+      "drug_id": 1037,
+      "smiles": "C1CCN(C1)C(=O)NC2=CC=CC(=C2)NC3=NC=C(C(=N3)NCCCNC(=O)C4=CC=CS4)I",
+      "moa": "Dual inhibitor of 3-phosphoinositide-dependent kinase-1 (PDK1) and TBK1 / IKKepsilon kinases",
+      "therapeutic_class": "PDK1/TBK1 Kinase Inhibitor",
+      "primary_target": "PDPK1, TBK1",
+      "representation_type": "name",
+      "representation_value": "BX795"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "EMC-BAC-1",
+      "target_drugs": [
+        "BX795"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Examine intrinsic resistance of COSMIC 1503369 to PDK1/TBK1 inhibitor BX795.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 1.8433,
+      "primary_target": "PDPK1, TBK1",
+      "moa": "Dual inhibitor of 3-phosphoinositide-dependent kinase-1 (PDK1) and TBK1 / IKKepsilon kinases"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-028",
+    "task_type": "single_prediction",
+    "query": "How does EMC-BAC-1 respond to CID 10077147?",
+    "query_template": "How does {cell} respond to {drug}?",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-1",
+      "model_id": "SIDM00048",
+      "cosmic_id": 1503369,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "EMC-BAC-1",
+      "key_genomic_drivers": [
+        "TSC2 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "CDK4 (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "LUAD model with STK11/TSC2 inactivation and chromatin state alterations, demonstrating heightened response to DOT1L inhibitor EPZ5676.",
+      "sensitive_drug_key": "epz5676",
+      "sensitive_drug_id": 1563,
+      "sensitive_ln_ic50": -2.7886,
+      "resistant_drug_key": "bx795",
+      "resistant_drug_id": 1037,
+      "resistant_ln_ic50": 1.8433
+    },
+    "drug_1": {
+      "canonical_name": "BX795",
+      "generic_synonym": "BX-795",
+      "pubchem_cid": 10077147,
+      "chembl_id": "CHEMBL577784",
+      "drug_id": 1037,
+      "smiles": "C1CCN(C1)C(=O)NC2=CC=CC(=C2)NC3=NC=C(C(=N3)NCCCNC(=O)C4=CC=CS4)I",
+      "moa": "Dual inhibitor of 3-phosphoinositide-dependent kinase-1 (PDK1) and TBK1 / IKKepsilon kinases",
+      "therapeutic_class": "PDK1/TBK1 Kinase Inhibitor",
+      "primary_target": "PDPK1, TBK1",
+      "representation_type": "pubchem_id",
+      "representation_value": "CID 10077147"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "EMC-BAC-1",
+      "target_drugs": [
+        "BX795"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Evaluate response of EMC-BAC-1 to CID 10077147 (BX795).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 1.8433,
+      "primary_target": "PDPK1, TBK1",
+      "moa": "Dual inhibitor of 3-phosphoinositide-dependent kinase-1 (PDK1) and TBK1 / IKKepsilon kinases"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-029",
+    "task_type": "single_prediction",
+    "query": "Predict the anti-cancer drug response for the EMC-BAC-2- AZD5582 pair.",
+    "query_template": "Predict the anti-cancer drug response for the {cell}- {drug} pair.",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-2",
+      "model_id": "SIDM00047",
+      "cosmic_id": 1503370,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "EMC-BAC-2",
+      "key_genomic_drivers": [
+        "KRAS (VAF=1.0)",
+        "MAP2K1 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "ERBB2 (+2)",
+        "NF1 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive dual MAPK-altered (KRAS/MAP2K1) lung carcinoma susceptible to IAP degradation and TNF-mediated apoptosis via AZD5582.",
+      "sensitive_drug_key": "azd5582",
+      "sensitive_drug_id": 1617,
+      "sensitive_ln_ic50": -2.3208,
+      "resistant_drug_key": "ve821",
+      "resistant_drug_id": 2111,
+      "resistant_ln_ic50": 1.2643
+    },
+    "drug_1": {
+      "canonical_name": "AZD5582",
+      "generic_synonym": "AZD-5582",
+      "pubchem_cid": 49847690,
+      "chembl_id": "CHEMBL3108827",
+      "drug_id": 1617,
+      "smiles": "C[C@@H](C(=O)N[C@@H](C1CCCCC1)C(=O)N2CCC[C@H]2C(=O)N[C@@H]3[C@@H](CC4=CC=CC=C34)OCC#CC#CCO[C@@H]5CC6=CC=CC=C6[C@@H]5NC(=O)[C@@H]7CCCN7C(=O)[C@H](C8CCCCC8)NC(=O)[C@H](C)NC)NC",
+      "moa": "Dimeric Smac mimetic / IAP antagonist inducing rapid degradation of cIAP1/cIAP2 and XIAP, triggering caspase-8 activation",
+      "therapeutic_class": "Smac Mimetic / IAP Antagonist",
+      "primary_target": "BIRC2, BIRC3, XIAP",
+      "representation_type": "name",
+      "representation_value": "AZD5582"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "EMC-BAC-2",
+      "target_drugs": [
+        "AZD5582"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Predict anti-cancer response of KRAS/MAP2K1 mutant EMC-BAC-2 to Smac mimetic AZD5582.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -2.3208,
+      "primary_target": "BIRC2, BIRC3, XIAP",
+      "moa": "Dimeric Smac mimetic / IAP antagonist inducing rapid degradation of cIAP1/cIAP2 and XIAP, triggering caspase-8 activation"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-030",
+    "task_type": "single_prediction",
+    "query": "Is SIDM00047 sensitive to C[C@@H](C(=O)N[C@@H](C1CCCCC1)C(=O)N2CCC[C@H]2C(=O)N[C@@H]3[C@@H](CC4=CC=CC=C34)OCC#CC#CCO[C@@H]5CC6=CC=CC=C6[C@@H]5NC(=O)[C@@H]7CCCN7C(=O)[C@H](C8CCCCC8)NC(=O)[C@H](C)NC)NC?",
+    "query_template": "Is {cell} sensitive to {drug}?",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-2",
+      "model_id": "SIDM00047",
+      "cosmic_id": 1503370,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00047",
+      "key_genomic_drivers": [
+        "KRAS (VAF=1.0)",
+        "MAP2K1 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "ERBB2 (+2)",
+        "NF1 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive dual MAPK-altered (KRAS/MAP2K1) lung carcinoma susceptible to IAP degradation and TNF-mediated apoptosis via AZD5582.",
+      "sensitive_drug_key": "azd5582",
+      "sensitive_drug_id": 1617,
+      "sensitive_ln_ic50": -2.3208,
+      "resistant_drug_key": "ve821",
+      "resistant_drug_id": 2111,
+      "resistant_ln_ic50": 1.2643
+    },
+    "drug_1": {
+      "canonical_name": "AZD5582",
+      "generic_synonym": "AZD-5582",
+      "pubchem_cid": 49847690,
+      "chembl_id": "CHEMBL3108827",
+      "drug_id": 1617,
+      "smiles": "C[C@@H](C(=O)N[C@@H](C1CCCCC1)C(=O)N2CCC[C@H]2C(=O)N[C@@H]3[C@@H](CC4=CC=CC=C34)OCC#CC#CCO[C@@H]5CC6=CC=CC=C6[C@@H]5NC(=O)[C@@H]7CCCN7C(=O)[C@H](C8CCCCC8)NC(=O)[C@H](C)NC)NC",
+      "moa": "Dimeric Smac mimetic / IAP antagonist inducing rapid degradation of cIAP1/cIAP2 and XIAP, triggering caspase-8 activation",
+      "therapeutic_class": "Smac Mimetic / IAP Antagonist",
+      "primary_target": "BIRC2, BIRC3, XIAP",
+      "representation_type": "smiles",
+      "representation_value": "C[C@@H](C(=O)N[C@@H](C1CCCCC1)C(=O)N2CCC[C@H]2C(=O)N[C@@H]3[C@@H](CC4=CC=CC=C34)OCC#CC#CCO[C@@H]5CC6=CC=CC=C6[C@@H]5NC(=O)[C@@H]7CCCN7C(=O)[C@H](C8CCCCC8)NC(=O)[C@H](C)NC)NC"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "EMC-BAC-2",
+      "target_drugs": [
+        "AZD5582"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Determine sensitivity of SIDM00047 to raw SMILES string of IAP antagonist AZD5582.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "sensitive",
+      "experimental_ln_ic50": -2.3208,
+      "primary_target": "BIRC2, BIRC3, XIAP",
+      "moa": "Dimeric Smac mimetic / IAP antagonist inducing rapid degradation of cIAP1/cIAP2 and XIAP, triggering caspase-8 activation"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-031",
+    "task_type": "single_prediction",
+    "query": "Why is 1503370 resistant to CHEMBL1766779?",
+    "query_template": "Why is {cell} resistant to {drug}?",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-2",
+      "model_id": "SIDM00047",
+      "cosmic_id": 1503370,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "1503370",
+      "key_genomic_drivers": [
+        "KRAS (VAF=1.0)",
+        "MAP2K1 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "ERBB2 (+2)",
+        "NF1 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive dual MAPK-altered (KRAS/MAP2K1) lung carcinoma susceptible to IAP degradation and TNF-mediated apoptosis via AZD5582.",
+      "sensitive_drug_key": "azd5582",
+      "sensitive_drug_id": 1617,
+      "sensitive_ln_ic50": -2.3208,
+      "resistant_drug_key": "ve821",
+      "resistant_drug_id": 2111,
+      "resistant_ln_ic50": 1.2643
+    },
+    "drug_1": {
+      "canonical_name": "VE821",
+      "generic_synonym": "VE-821",
+      "pubchem_cid": 51000408,
+      "chembl_id": "CHEMBL1766779",
+      "drug_id": 2111,
+      "smiles": "CS(=O)(=O)C1=CC=C(C=C1)C2=CN=C(C(=N2)C(=O)NC3=CC=CC=C3)N",
+      "moa": "Potent, selective ATP-competitive inhibitor of ATR kinase, sensitizing cancer cells to replication fork collapse",
+      "therapeutic_class": "ATR Kinase Inhibitor",
+      "primary_target": "ATR",
+      "representation_type": "chembl_id",
+      "representation_value": "CHEMBL1766779"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "EMC-BAC-2",
+      "target_drugs": [
+        "VE821"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Investigate relative resistance of COSMIC 1503370 to ATR inhibitor CHEMBL1766779 (VE821).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 1.2643,
+      "primary_target": "ATR",
+      "moa": "Potent, selective ATP-competitive inhibitor of ATR kinase, sensitizing cancer cells to replication fork collapse"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-032",
+    "task_type": "single_prediction",
+    "query": "Explain the response of EMC-BAC-2 to VE-821.",
+    "query_template": "Explain the response of {cell} to {drug}.",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-2",
+      "model_id": "SIDM00047",
+      "cosmic_id": 1503370,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "EMC-BAC-2",
+      "key_genomic_drivers": [
+        "KRAS (VAF=1.0)",
+        "MAP2K1 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "ERBB2 (+2)",
+        "NF1 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive dual MAPK-altered (KRAS/MAP2K1) lung carcinoma susceptible to IAP degradation and TNF-mediated apoptosis via AZD5582.",
+      "sensitive_drug_key": "azd5582",
+      "sensitive_drug_id": 1617,
+      "sensitive_ln_ic50": -2.3208,
+      "resistant_drug_key": "ve821",
+      "resistant_drug_id": 2111,
+      "resistant_ln_ic50": 1.2643
+    },
+    "drug_1": {
+      "canonical_name": "VE821",
+      "generic_synonym": "VE-821",
+      "pubchem_cid": 51000408,
+      "chembl_id": "CHEMBL1766779",
+      "drug_id": 2111,
+      "smiles": "CS(=O)(=O)C1=CC=C(C=C1)C2=CN=C(C(=N2)C(=O)NC3=CC=CC=C3)N",
+      "moa": "Potent, selective ATP-competitive inhibitor of ATR kinase, sensitizing cancer cells to replication fork collapse",
+      "therapeutic_class": "ATR Kinase Inhibitor",
+      "primary_target": "ATR",
+      "representation_type": "synonym",
+      "representation_value": "VE-821"
+    },
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "single_prediction",
+      "target_cell_line": "EMC-BAC-2",
+      "target_drugs": [
+        "VE821"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Profile response of MAPK-driven line EMC-BAC-2 to ATR inhibitor VE-821.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "pair_status": "resistant",
+      "experimental_ln_ic50": 1.2643,
+      "primary_target": "ATR",
+      "moa": "Potent, selective ATP-competitive inhibitor of ATR kinase, sensitizing cancer cells to replication fork collapse"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-033",
+    "task_type": "comparative",
+    "query": "Compare the response of VMRC-LCD to Alisertib and Bortezomib, and explain why the responses might differ.",
+    "query_template": "Compare the response of {cell} to {drug1} and {drug2}, and explain why the responses might differ.",
+    "cell_line": {
+      "cell_line_name": "VMRC-LCD",
+      "model_id": "SIDM00320",
+      "cosmic_id": 713869,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "VMRC-LCD",
+      "key_genomic_drivers": [
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)",
+        "PIK3CA (VAF=1.0)",
+        "CDK4 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive lung adenocarcinoma with co-mutant STK11/TP53/PIK3CA and CDK4 amplification, driving dependency on mitotic regulators.",
+      "sensitive_drug_key": "alisertib",
+      "sensitive_drug_id": 1051,
+      "sensitive_ln_ic50": -1.0755,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 3.8022
+    },
+    "drug_1": {
+      "canonical_name": "Alisertib",
+      "generic_synonym": "MLN8237",
+      "pubchem_cid": 24771867,
+      "chembl_id": "CHEMBL483158",
+      "drug_id": 1051,
+      "smiles": "COC1=C(C(=CC=C1)F)C2=NCC3=CN=C(N=C3C4=C2C=C(C=C4)Cl)NC5=CC(=C(C=C5)C(=O)O)OC",
+      "moa": "Selective Aurora kinase A (AURKA) inhibitor causing mitotic spindle disruption, G2/M arrest, and apoptosis",
+      "therapeutic_class": "Aurora Kinase A Inhibitor",
+      "primary_target": "AURKA",
+      "representation_type": "name",
+      "representation_value": "Alisertib"
+    },
+    "drug_2": {
+      "canonical_name": "Bortezomib",
+      "generic_synonym": "Velcade",
+      "pubchem_cid": 387447,
+      "chembl_id": "CHEMBL325041",
+      "drug_id": 1191,
+      "smiles": "B([C@H](CC(C)C)NC(=O)[C@H](CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression",
+      "therapeutic_class": "26S Proteasome Inhibitor",
+      "primary_target": "PSMB5",
+      "representation_type": "name",
+      "representation_value": "Bortezomib"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "VMRC-LCD",
+      "target_drugs": [
+        "Alisertib",
+        "Bortezomib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Contrast mitotic spindle targeting via Alisertib (ln_ic50=-1.08) vs proteasomal inhibition via Bortezomib (ln_ic50=3.80) in CDK4-amplified VMRC-LCD.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "alisertib",
+      "sensitive_ln_ic50": -1.0755,
+      "resistant_drug": "bortezomib",
+      "resistant_ln_ic50": 3.8022,
+      "mechanistic_contrast": "Alisertib (Selective Aurora kinase A (AURKA) inhibitor causing mitotic spindle disruption, G2/M arrest, and apoptosis) vs Bortezomib (Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-034",
+    "task_type": "comparative",
+    "query": "Between MLN8237 and CHEMBL325041, which is more effective against SIDM00320?",
+    "query_template": "Between {drug1} and {drug2}, which is more effective against {cell}?",
+    "cell_line": {
+      "cell_line_name": "VMRC-LCD",
+      "model_id": "SIDM00320",
+      "cosmic_id": 713869,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00320",
+      "key_genomic_drivers": [
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)",
+        "PIK3CA (VAF=1.0)",
+        "CDK4 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive lung adenocarcinoma with co-mutant STK11/TP53/PIK3CA and CDK4 amplification, driving dependency on mitotic regulators.",
+      "sensitive_drug_key": "alisertib",
+      "sensitive_drug_id": 1051,
+      "sensitive_ln_ic50": -1.0755,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 3.8022
+    },
+    "drug_1": {
+      "canonical_name": "Alisertib",
+      "generic_synonym": "MLN8237",
+      "pubchem_cid": 24771867,
+      "chembl_id": "CHEMBL483158",
+      "drug_id": 1051,
+      "smiles": "COC1=C(C(=CC=C1)F)C2=NCC3=CN=C(N=C3C4=C2C=C(C=C4)Cl)NC5=CC(=C(C=C5)C(=O)O)OC",
+      "moa": "Selective Aurora kinase A (AURKA) inhibitor causing mitotic spindle disruption, G2/M arrest, and apoptosis",
+      "therapeutic_class": "Aurora Kinase A Inhibitor",
+      "primary_target": "AURKA",
+      "representation_type": "synonym",
+      "representation_value": "MLN8237"
+    },
+    "drug_2": {
+      "canonical_name": "Bortezomib",
+      "generic_synonym": "Velcade",
+      "pubchem_cid": 387447,
+      "chembl_id": "CHEMBL325041",
+      "drug_id": 1191,
+      "smiles": "B([C@H](CC(C)C)NC(=O)[C@H](CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression",
+      "therapeutic_class": "26S Proteasome Inhibitor",
+      "primary_target": "PSMB5",
+      "representation_type": "chembl_id",
+      "representation_value": "CHEMBL325041"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "VMRC-LCD",
+      "target_drugs": [
+        "Alisertib",
+        "Bortezomib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Compare MLN8237 against CHEMBL325041 in aggressive lung adenocarcinoma model SIDM00320.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "alisertib",
+      "sensitive_ln_ic50": -1.0755,
+      "resistant_drug": "bortezomib",
+      "resistant_ln_ic50": 3.8022,
+      "mechanistic_contrast": "Alisertib (Selective Aurora kinase A (AURKA) inhibitor causing mitotic spindle disruption, G2/M arrest, and apoptosis) vs Bortezomib (Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-035",
+    "task_type": "comparative",
+    "query": "Compare the response of SW1573 to GW441756 and Tykerb, and explain why the responses might differ.",
+    "query_template": "Compare the response of {cell} to {drug1} and {drug2}, and explain why the responses might differ.",
+    "cell_line": {
+      "cell_line_name": "SW1573",
+      "model_id": "SIDM01163",
+      "cosmic_id": 724878,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "SW1573",
+      "key_genomic_drivers": [
+        "KRAS G12C (VAF=0.85)",
+        "CTNNB1 (VAF=0.64)",
+        "ATM (VAF=0.53)",
+        "CDKN2A (-2)",
+        "SMAD4 (-2)"
+      ],
+      "biological_context": "Canonical KRAS G12C mutant LUAD line; downstream MAPK activation bypasses EGFR/HER2 blockade causing intrinsic Lapatinib resistance.",
+      "sensitive_drug_key": "gw441756",
+      "sensitive_drug_id": 1023,
+      "sensitive_ln_ic50": -0.9119,
+      "resistant_drug_key": "lapatinib",
+      "resistant_drug_id": 1558,
+      "resistant_ln_ic50": 2.8884
+    },
+    "drug_1": {
+      "canonical_name": "GW441756",
+      "generic_synonym": "GW-441756",
+      "pubchem_cid": 73755109,
+      "chembl_id": "CHEMBL5308477",
+      "drug_id": 1023,
+      "smiles": "CN1C=C(C2=CC=CC=C21)/C=C\\3/C4=C(C=CC=N4)NC3=O",
+      "moa": "Potent and selective ATP-competitive inhibitor of TrkA (NTRK1) receptor tyrosine kinase",
+      "therapeutic_class": "TrkA Inhibitor",
+      "primary_target": "NTRK1",
+      "representation_type": "name",
+      "representation_value": "GW441756"
+    },
+    "drug_2": {
+      "canonical_name": "Lapatinib",
+      "generic_synonym": "Tykerb",
+      "pubchem_cid": 208908,
+      "chembl_id": "CHEMBL554",
+      "drug_id": 1558,
+      "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+      "moa": "Dual reversible tyrosine kinase inhibitor of EGFR (HER1) and ERBB2 (HER2)",
+      "therapeutic_class": "Dual EGFR/HER2 Inhibitor",
+      "primary_target": "EGFR, ERBB2",
+      "representation_type": "synonym",
+      "representation_value": "Tykerb"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "SW1573",
+      "target_drugs": [
+        "GW441756",
+        "Lapatinib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Contrast TrkA inhibition via GW441756 (ln_ic50=-0.91) against Tykerb (ln_ic50=2.89) bypassed by KRAS G12C in SW1573.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "gw441756",
+      "sensitive_ln_ic50": -0.9119,
+      "resistant_drug": "lapatinib",
+      "resistant_ln_ic50": 2.8884,
+      "mechanistic_contrast": "GW441756 (Potent and selective ATP-competitive inhibitor of TrkA (NTRK1) receptor tyrosine kinase) vs Lapatinib (Dual reversible tyrosine kinase inhibitor of EGFR (HER1) and ERBB2 (HER2))"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-036",
+    "task_type": "comparative",
+    "query": "Between CHEMBL5308477 and Lapatinib, which is more effective against 724878?",
+    "query_template": "Between {drug1} and {drug2}, which is more effective against {cell}?",
+    "cell_line": {
+      "cell_line_name": "SW1573",
+      "model_id": "SIDM01163",
+      "cosmic_id": 724878,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "724878",
+      "key_genomic_drivers": [
+        "KRAS G12C (VAF=0.85)",
+        "CTNNB1 (VAF=0.64)",
+        "ATM (VAF=0.53)",
+        "CDKN2A (-2)",
+        "SMAD4 (-2)"
+      ],
+      "biological_context": "Canonical KRAS G12C mutant LUAD line; downstream MAPK activation bypasses EGFR/HER2 blockade causing intrinsic Lapatinib resistance.",
+      "sensitive_drug_key": "gw441756",
+      "sensitive_drug_id": 1023,
+      "sensitive_ln_ic50": -0.9119,
+      "resistant_drug_key": "lapatinib",
+      "resistant_drug_id": 1558,
+      "resistant_ln_ic50": 2.8884
+    },
+    "drug_1": {
+      "canonical_name": "GW441756",
+      "generic_synonym": "GW-441756",
+      "pubchem_cid": 73755109,
+      "chembl_id": "CHEMBL5308477",
+      "drug_id": 1023,
+      "smiles": "CN1C=C(C2=CC=CC=C21)/C=C\\3/C4=C(C=CC=N4)NC3=O",
+      "moa": "Potent and selective ATP-competitive inhibitor of TrkA (NTRK1) receptor tyrosine kinase",
+      "therapeutic_class": "TrkA Inhibitor",
+      "primary_target": "NTRK1",
+      "representation_type": "chembl_id",
+      "representation_value": "CHEMBL5308477"
+    },
+    "drug_2": {
+      "canonical_name": "Lapatinib",
+      "generic_synonym": "Tykerb",
+      "pubchem_cid": 208908,
+      "chembl_id": "CHEMBL554",
+      "drug_id": 1558,
+      "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+      "moa": "Dual reversible tyrosine kinase inhibitor of EGFR (HER1) and ERBB2 (HER2)",
+      "therapeutic_class": "Dual EGFR/HER2 Inhibitor",
+      "primary_target": "EGFR, ERBB2",
+      "representation_type": "name",
+      "representation_value": "Lapatinib"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "SW1573",
+      "target_drugs": [
+        "GW441756",
+        "Lapatinib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Evaluate efficacy differential between CHEMBL5308477 and Lapatinib in KRAS-mutant COSMIC 724878.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "gw441756",
+      "sensitive_ln_ic50": -0.9119,
+      "resistant_drug": "lapatinib",
+      "resistant_ln_ic50": 2.8884,
+      "mechanistic_contrast": "GW441756 (Potent and selective ATP-competitive inhibitor of TrkA (NTRK1) receptor tyrosine kinase) vs Lapatinib (Dual reversible tyrosine kinase inhibitor of EGFR (HER1) and ERBB2 (HER2))"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-037",
+    "task_type": "comparative",
+    "query": "Compare the response of KNS-62 to Uprosertib and Sabutoclax, and explain why the responses might differ.",
+    "query_template": "Compare the response of {cell} to {drug1} and {drug2}, and explain why the responses might differ.",
+    "cell_line": {
+      "cell_line_name": "KNS-62",
+      "model_id": "SIDM00606",
+      "cosmic_id": 753569,
+      "tissue": "lung",
+      "cancer_type": "LUSC",
+      "representation_type": "name",
+      "representation_value": "KNS-62",
+      "key_genomic_drivers": [
+        "ATM (VAF=1.0)",
+        "CDKN2A (VAF=1.0)",
+        "RB1 (VAF=1.0)",
+        "EGFR (+2)",
+        "PIK3CA (+2)"
+      ],
+      "biological_context": "Squamous lung carcinoma with high-level PIK3CA amplification driving hyperactive Akt survival signaling and marked sensitivity to Uprosertib.",
+      "sensitive_drug_key": "uprosertib",
+      "sensitive_drug_id": 1553,
+      "sensitive_ln_ic50": -1.729,
+      "resistant_drug_key": "sabutoclax",
+      "resistant_drug_id": 1849,
+      "resistant_ln_ic50": 1.9488
+    },
+    "drug_1": {
+      "canonical_name": "Uprosertib",
+      "generic_synonym": "GSK2141795",
+      "pubchem_cid": 51042438,
+      "chembl_id": "CHEMBL3137336",
+      "drug_id": 1553,
+      "smiles": "CN1C(=C(C=N1)Cl)C2=C(OC(=C2)C(=O)N[C@@H](CC3=CC(=C(C=C3)F)F)CN)Cl",
+      "moa": "Potent, ATP-competitive pan-Akt (Akt1/Akt2/Akt3) kinase inhibitor blocking downstream survival and mTOR signaling",
+      "therapeutic_class": "Pan-Akt Kinase Inhibitor",
+      "primary_target": "AKT1, AKT2, AKT3",
+      "representation_type": "name",
+      "representation_value": "Uprosertib"
+    },
+    "drug_2": {
+      "canonical_name": "Sabutoclax",
+      "generic_synonym": "BI-97C1",
+      "pubchem_cid": 46236925,
+      "chembl_id": "CHEMBL6150362",
+      "drug_id": 1849,
+      "smiles": "CC1=CC2=C(C(=C(C=C2C(=C1C3=C(C4=CC(=C(C(=C4C=C3C)C(=O)NC[C@H](C)C5=CC=CC=C5)O)O)O)O)O)O)C(=O)NC[C@H](C)C6=CC=CC=C6",
+      "moa": "Pan-Bcl-2 family protein antagonist (inhibits Bcl-2, Bcl-xL, Mcl-1, and Bfl-1), activating mitochondrial apoptosis",
+      "therapeutic_class": "Pan-Bcl-2 Family Antagonist",
+      "primary_target": "BCL2, BCL2L1, MCL1",
+      "representation_type": "name",
+      "representation_value": "Sabutoclax"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "KNS-62",
+      "target_drugs": [
+        "Uprosertib",
+        "Sabutoclax"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Contrast PI3K/Akt pathway addiction targeting via Uprosertib (ln_ic50=-1.73) vs Bcl-2 antagonism via Sabutoclax (ln_ic50=1.95) in KNS-62.",
+      "cancer_type": "LUSC",
+      "tissue": "lung",
+      "sensitive_drug": "uprosertib",
+      "sensitive_ln_ic50": -1.729,
+      "resistant_drug": "sabutoclax",
+      "resistant_ln_ic50": 1.9488,
+      "mechanistic_contrast": "Uprosertib (Potent, ATP-competitive pan-Akt (Akt1/Akt2/Akt3) kinase inhibitor blocking downstream survival and mTOR signaling) vs Sabutoclax (Pan-Bcl-2 family protein antagonist (inhibits Bcl-2, Bcl-xL, Mcl-1, and Bfl-1), activating mitochondrial apoptosis)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-038",
+    "task_type": "comparative",
+    "query": "Between GSK2141795 and CID 46236925, which is more effective against SIDM00606?",
+    "query_template": "Between {drug1} and {drug2}, which is more effective against {cell}?",
+    "cell_line": {
+      "cell_line_name": "KNS-62",
+      "model_id": "SIDM00606",
+      "cosmic_id": 753569,
+      "tissue": "lung",
+      "cancer_type": "LUSC",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00606",
+      "key_genomic_drivers": [
+        "ATM (VAF=1.0)",
+        "CDKN2A (VAF=1.0)",
+        "RB1 (VAF=1.0)",
+        "EGFR (+2)",
+        "PIK3CA (+2)"
+      ],
+      "biological_context": "Squamous lung carcinoma with high-level PIK3CA amplification driving hyperactive Akt survival signaling and marked sensitivity to Uprosertib.",
+      "sensitive_drug_key": "uprosertib",
+      "sensitive_drug_id": 1553,
+      "sensitive_ln_ic50": -1.729,
+      "resistant_drug_key": "sabutoclax",
+      "resistant_drug_id": 1849,
+      "resistant_ln_ic50": 1.9488
+    },
+    "drug_1": {
+      "canonical_name": "Uprosertib",
+      "generic_synonym": "GSK2141795",
+      "pubchem_cid": 51042438,
+      "chembl_id": "CHEMBL3137336",
+      "drug_id": 1553,
+      "smiles": "CN1C(=C(C=N1)Cl)C2=C(OC(=C2)C(=O)N[C@@H](CC3=CC(=C(C=C3)F)F)CN)Cl",
+      "moa": "Potent, ATP-competitive pan-Akt (Akt1/Akt2/Akt3) kinase inhibitor blocking downstream survival and mTOR signaling",
+      "therapeutic_class": "Pan-Akt Kinase Inhibitor",
+      "primary_target": "AKT1, AKT2, AKT3",
+      "representation_type": "synonym",
+      "representation_value": "GSK2141795"
+    },
+    "drug_2": {
+      "canonical_name": "Sabutoclax",
+      "generic_synonym": "BI-97C1",
+      "pubchem_cid": 46236925,
+      "chembl_id": "CHEMBL6150362",
+      "drug_id": 1849,
+      "smiles": "CC1=CC2=C(C(=C(C=C2C(=C1C3=C(C4=CC(=C(C(=C4C=C3C)C(=O)NC[C@H](C)C5=CC=CC=C5)O)O)O)O)O)O)C(=O)NC[C@H](C)C6=CC=CC=C6",
+      "moa": "Pan-Bcl-2 family protein antagonist (inhibits Bcl-2, Bcl-xL, Mcl-1, and Bfl-1), activating mitochondrial apoptosis",
+      "therapeutic_class": "Pan-Bcl-2 Family Antagonist",
+      "primary_target": "BCL2, BCL2L1, MCL1",
+      "representation_type": "pubchem_id",
+      "representation_value": "CID 46236925"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "KNS-62",
+      "target_drugs": [
+        "Uprosertib",
+        "Sabutoclax"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Compare Akt inhibitor GSK2141795 with pan-Bcl-2 antagonist CID 46236925 in PIK3CA-amplified LUSC model SIDM00606.",
+      "cancer_type": "LUSC",
+      "tissue": "lung",
+      "sensitive_drug": "uprosertib",
+      "sensitive_ln_ic50": -1.729,
+      "resistant_drug": "sabutoclax",
+      "resistant_ln_ic50": 1.9488,
+      "mechanistic_contrast": "Uprosertib (Potent, ATP-competitive pan-Akt (Akt1/Akt2/Akt3) kinase inhibitor blocking downstream survival and mTOR signaling) vs Sabutoclax (Pan-Bcl-2 family protein antagonist (inhibits Bcl-2, Bcl-xL, Mcl-1, and Bfl-1), activating mitochondrial apoptosis)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-039",
+    "task_type": "comparative",
+    "query": "Compare the response of LC-2-ad to Jakafi and Methotrexate, and explain why the responses might differ.",
+    "query_template": "Compare the response of {cell} to {drug1} and {drug2}, and explain why the responses might differ.",
+    "cell_line": {
+      "cell_line_name": "LC-2-ad",
+      "model_id": "SIDM00297",
+      "cosmic_id": 907786,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "LC-2-ad",
+      "key_genomic_drivers": [
+        "CCDC6-RET (fusion)",
+        "ATM (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "MYC (+2)",
+        "EGFR (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "CCDC6-RET fusion-driven LUAD with concurrent JAK2 alteration, conferring pathway vulnerability to Ruxolitinib over antimetabolites.",
+      "sensitive_drug_key": "ruxolitinib",
+      "sensitive_drug_id": 1507,
+      "sensitive_ln_ic50": -1.6773,
+      "resistant_drug_key": "methotrexate",
+      "resistant_drug_id": 1008,
+      "resistant_ln_ic50": 0.9595
+    },
+    "drug_1": {
+      "canonical_name": "Ruxolitinib",
+      "generic_synonym": "Jakafi",
+      "pubchem_cid": 25126798,
+      "chembl_id": "CHEMBL1789941",
+      "drug_id": 1507,
+      "smiles": "C1CCC(C1)[C@@H](CC#N)N2C=C(C=N2)C3=C4C=CNC4=NC=N3",
+      "moa": "Selective Janus kinase 1 and 2 (JAK1/JAK2) inhibitor, suppressing STAT3/STAT5 phosphorylation and signaling",
+      "therapeutic_class": "JAK1/JAK2 Inhibitor",
+      "primary_target": "JAK1, JAK2",
+      "representation_type": "synonym",
+      "representation_value": "Jakafi"
+    },
+    "drug_2": {
+      "canonical_name": "Methotrexate",
+      "generic_synonym": "Rheumatrex",
+      "pubchem_cid": 126941,
+      "chembl_id": "CHEMBL34259",
+      "drug_id": 1008,
+      "smiles": "CN(CC1=CN=C2C(=N1)C(=NC(=N2)N)N)C3=CC=C(C=C3)C(=O)N[C@@H](CCC(=O)O)C(=O)O",
+      "moa": "Inhibition of dihydrofolate reductase (DHFR), depleting tetrahydrofolates and blocking de novo purine/thymidylate synthesis",
+      "therapeutic_class": "Antifolate Antimetabolite",
+      "primary_target": "DHFR",
+      "representation_type": "name",
+      "representation_value": "Methotrexate"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "LC-2-ad",
+      "target_drugs": [
+        "Ruxolitinib",
+        "Methotrexate"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Contrast JAK/STAT suppression via Jakafi (ln_ic50=-1.68) vs antifolate Methotrexate (ln_ic50=0.96) in RET-rearranged LC-2-ad.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "ruxolitinib",
+      "sensitive_ln_ic50": -1.6773,
+      "resistant_drug": "methotrexate",
+      "resistant_ln_ic50": 0.9595,
+      "mechanistic_contrast": "Ruxolitinib (Selective Janus kinase 1 and 2 (JAK1/JAK2) inhibitor, suppressing STAT3/STAT5 phosphorylation and signaling) vs Methotrexate (Inhibition of dihydrofolate reductase (DHFR), depleting tetrahydrofolates and blocking de novo purine/thymidylate synthesis)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-040",
+    "task_type": "comparative",
+    "query": "Between CHEMBL1789941 and Rheumatrex, which is more effective against 907786?",
+    "query_template": "Between {drug1} and {drug2}, which is more effective against {cell}?",
+    "cell_line": {
+      "cell_line_name": "LC-2-ad",
+      "model_id": "SIDM00297",
+      "cosmic_id": 907786,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "907786",
+      "key_genomic_drivers": [
+        "CCDC6-RET (fusion)",
+        "ATM (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "MYC (+2)",
+        "EGFR (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "CCDC6-RET fusion-driven LUAD with concurrent JAK2 alteration, conferring pathway vulnerability to Ruxolitinib over antimetabolites.",
+      "sensitive_drug_key": "ruxolitinib",
+      "sensitive_drug_id": 1507,
+      "sensitive_ln_ic50": -1.6773,
+      "resistant_drug_key": "methotrexate",
+      "resistant_drug_id": 1008,
+      "resistant_ln_ic50": 0.9595
+    },
+    "drug_1": {
+      "canonical_name": "Ruxolitinib",
+      "generic_synonym": "Jakafi",
+      "pubchem_cid": 25126798,
+      "chembl_id": "CHEMBL1789941",
+      "drug_id": 1507,
+      "smiles": "C1CCC(C1)[C@@H](CC#N)N2C=C(C=N2)C3=C4C=CNC4=NC=N3",
+      "moa": "Selective Janus kinase 1 and 2 (JAK1/JAK2) inhibitor, suppressing STAT3/STAT5 phosphorylation and signaling",
+      "therapeutic_class": "JAK1/JAK2 Inhibitor",
+      "primary_target": "JAK1, JAK2",
+      "representation_type": "chembl_id",
+      "representation_value": "CHEMBL1789941"
+    },
+    "drug_2": {
+      "canonical_name": "Methotrexate",
+      "generic_synonym": "Rheumatrex",
+      "pubchem_cid": 126941,
+      "chembl_id": "CHEMBL34259",
+      "drug_id": 1008,
+      "smiles": "CN(CC1=CN=C2C(=N1)C(=NC(=N2)N)N)C3=CC=C(C=C3)C(=O)N[C@@H](CCC(=O)O)C(=O)O",
+      "moa": "Inhibition of dihydrofolate reductase (DHFR), depleting tetrahydrofolates and blocking de novo purine/thymidylate synthesis",
+      "therapeutic_class": "Antifolate Antimetabolite",
+      "primary_target": "DHFR",
+      "representation_type": "synonym",
+      "representation_value": "Rheumatrex"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "LC-2-ad",
+      "target_drugs": [
+        "Ruxolitinib",
+        "Methotrexate"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Evaluate whether CHEMBL1789941 is more potent than Rheumatrex in RET/JAK2-altered COSMIC 907786.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "ruxolitinib",
+      "sensitive_ln_ic50": -1.6773,
+      "resistant_drug": "methotrexate",
+      "resistant_ln_ic50": 0.9595,
+      "mechanistic_contrast": "Ruxolitinib (Selective Janus kinase 1 and 2 (JAK1/JAK2) inhibitor, suppressing STAT3/STAT5 phosphorylation and signaling) vs Methotrexate (Inhibition of dihydrofolate reductase (DHFR), depleting tetrahydrofolates and blocking de novo purine/thymidylate synthesis)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-041",
+    "task_type": "comparative",
+    "query": "Compare the response of NCI-H1993 to Savolitinib and WIKI4, and explain why the responses might differ.",
+    "query_template": "Compare the response of {cell} to {drug1} and {drug2}, and explain why the responses might differ.",
+    "cell_line": {
+      "cell_line_name": "NCI-H1993",
+      "model_id": "SIDM00758",
+      "cosmic_id": 908476,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "NCI-H1993",
+      "key_genomic_drivers": [
+        "MET (+2)",
+        "CDK4 (+2)",
+        "ATM (+2)",
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)"
+      ],
+      "biological_context": "Gold-standard high-level MET amplified lung adenocarcinoma with constitutive MET activation, exhibiting profound sensitivity to Savolitinib.",
+      "sensitive_drug_key": "savolitinib",
+      "sensitive_drug_id": 1936,
+      "sensitive_ln_ic50": -5.2236,
+      "resistant_drug_key": "wiki4",
+      "resistant_drug_id": 1940,
+      "resistant_ln_ic50": 1.5319
+    },
+    "drug_1": {
+      "canonical_name": "Savolitinib",
+      "generic_synonym": "Orpathys",
+      "pubchem_cid": 68289010,
+      "chembl_id": "CHEMBL3334567",
+      "drug_id": 1936,
+      "smiles": "C[C@@H](C1=CN2C=CN=C2C=C1)N3C4=NC(=CN=C4N=N3)C5=CN(N=C5)C",
+      "moa": "Potent and selective ATP-competitive small-molecule inhibitor of MET receptor tyrosine kinase",
+      "therapeutic_class": "Selective MET Inhibitor",
+      "primary_target": "MET",
+      "representation_type": "name",
+      "representation_value": "Savolitinib"
+    },
+    "drug_2": {
+      "canonical_name": "WIKI4",
+      "generic_synonym": "WIKI-4",
+      "pubchem_cid": 2984337,
+      "chembl_id": "CHEMBL4303453",
+      "drug_id": 1940,
+      "smiles": "COC1=CC=C(C=C1)N2C(=NN=C2SCCCN3C(=O)C4=CC=CC5=C4C(=CC=C5)C3=O)C6=CC=NC=C6",
+      "moa": "Selective inhibitor of tankyrase 1 and 2 (TNKS1/2), preventing AXIN degradation and suppressing Wnt/beta-catenin signaling",
+      "therapeutic_class": "Tankyrase / Wnt Inhibitor",
+      "primary_target": "TNKS1, TNKS2",
+      "representation_type": "name",
+      "representation_value": "WIKI4"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "NCI-H1993",
+      "target_drugs": [
+        "Savolitinib",
+        "WIKI4"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Contrast on-target MET oncogene addiction targeting via Savolitinib (ln_ic50=-5.22) vs off-pathway tankyrase inhibition via WIKI4 (ln_ic50=1.53) in NCI-H1993.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "savolitinib",
+      "sensitive_ln_ic50": -5.2236,
+      "resistant_drug": "wiki4",
+      "resistant_ln_ic50": 1.5319,
+      "mechanistic_contrast": "Savolitinib (Potent and selective ATP-competitive small-molecule inhibitor of MET receptor tyrosine kinase) vs WIKI4 (Selective inhibitor of tankyrase 1 and 2 (TNKS1/2), preventing AXIN degradation and suppressing Wnt/beta-catenin signaling)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-042",
+    "task_type": "comparative",
+    "query": "Between CHEMBL3334567 and WIKI-4, which is more effective against SIDM00758?",
+    "query_template": "Between {drug1} and {drug2}, which is more effective against {cell}?",
+    "cell_line": {
+      "cell_line_name": "NCI-H1993",
+      "model_id": "SIDM00758",
+      "cosmic_id": 908476,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00758",
+      "key_genomic_drivers": [
+        "MET (+2)",
+        "CDK4 (+2)",
+        "ATM (+2)",
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)"
+      ],
+      "biological_context": "Gold-standard high-level MET amplified lung adenocarcinoma with constitutive MET activation, exhibiting profound sensitivity to Savolitinib.",
+      "sensitive_drug_key": "savolitinib",
+      "sensitive_drug_id": 1936,
+      "sensitive_ln_ic50": -5.2236,
+      "resistant_drug_key": "wiki4",
+      "resistant_drug_id": 1940,
+      "resistant_ln_ic50": 1.5319
+    },
+    "drug_1": {
+      "canonical_name": "Savolitinib",
+      "generic_synonym": "Orpathys",
+      "pubchem_cid": 68289010,
+      "chembl_id": "CHEMBL3334567",
+      "drug_id": 1936,
+      "smiles": "C[C@@H](C1=CN2C=CN=C2C=C1)N3C4=NC(=CN=C4N=N3)C5=CN(N=C5)C",
+      "moa": "Potent and selective ATP-competitive small-molecule inhibitor of MET receptor tyrosine kinase",
+      "therapeutic_class": "Selective MET Inhibitor",
+      "primary_target": "MET",
+      "representation_type": "chembl_id",
+      "representation_value": "CHEMBL3334567"
+    },
+    "drug_2": {
+      "canonical_name": "WIKI4",
+      "generic_synonym": "WIKI-4",
+      "pubchem_cid": 2984337,
+      "chembl_id": "CHEMBL4303453",
+      "drug_id": 1940,
+      "smiles": "COC1=CC=C(C=C1)N2C(=NN=C2SCCCN3C(=O)C4=CC=CC5=C4C(=CC=C5)C3=O)C6=CC=NC=C6",
+      "moa": "Selective inhibitor of tankyrase 1 and 2 (TNKS1/2), preventing AXIN degradation and suppressing Wnt/beta-catenin signaling",
+      "therapeutic_class": "Tankyrase / Wnt Inhibitor",
+      "primary_target": "TNKS1, TNKS2",
+      "representation_type": "synonym",
+      "representation_value": "WIKI-4"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "NCI-H1993",
+      "target_drugs": [
+        "Savolitinib",
+        "WIKI4"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Compare selective MET inhibitor CHEMBL3334567 with tankyrase inhibitor WIKI-4 in MET-amplified SIDM00758.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "savolitinib",
+      "sensitive_ln_ic50": -5.2236,
+      "resistant_drug": "wiki4",
+      "resistant_ln_ic50": 1.5319,
+      "mechanistic_contrast": "Savolitinib (Potent and selective ATP-competitive small-molecule inhibitor of MET receptor tyrosine kinase) vs WIKI4 (Selective inhibitor of tankyrase 1 and 2 (TNKS1/2), preventing AXIN degradation and suppressing Wnt/beta-catenin signaling)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-043",
+    "task_type": "comparative",
+    "query": "Compare the response of NCI-H3122 to Xalkori and Bortezomib, and explain why the responses might differ.",
+    "query_template": "Compare the response of {cell} to {drug1} and {drug2}, and explain why the responses might differ.",
+    "cell_line": {
+      "cell_line_name": "NCI-H3122",
+      "model_id": "SIDM00137",
+      "cosmic_id": 1240190,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "NCI-H3122",
+      "key_genomic_drivers": [
+        "EML4-ALK variant 1 (fusion)",
+        "ATM (VAF=1.0)",
+        "TP53 (VAF=0.99)",
+        "NF1 (VAF=0.97)",
+        "AKT1 (+1)"
+      ],
+      "biological_context": "Benchmark EML4-ALK rearranged lung adenocarcinoma displaying canonical clinical sensitivity to frontline ALK inhibitor Crizotinib.",
+      "sensitive_drug_key": "crizotinib",
+      "sensitive_drug_id": 1083,
+      "sensitive_ln_ic50": -1.9777,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 1.8609
+    },
+    "drug_1": {
+      "canonical_name": "Crizotinib",
+      "generic_synonym": "Xalkori",
+      "pubchem_cid": 11626560,
+      "chembl_id": "CHEMBL601719",
+      "drug_id": 1083,
+      "smiles": "C[C@H](C1=C(C=CC(=C1Cl)F)Cl)OC2=C(N=CC(=C2)C3=CN(N=C3)C4CCNCC4)N",
+      "moa": "Reversible ATP-competitive inhibitor of ALK, MET, and ROS1 receptor tyrosine kinases",
+      "therapeutic_class": "ALK/MET/ROS1 Inhibitor",
+      "primary_target": "ALK, MET, ROS1",
+      "representation_type": "synonym",
+      "representation_value": "Xalkori"
+    },
+    "drug_2": {
+      "canonical_name": "Bortezomib",
+      "generic_synonym": "Velcade",
+      "pubchem_cid": 387447,
+      "chembl_id": "CHEMBL325041",
+      "drug_id": 1191,
+      "smiles": "B([C@H](CC(C)C)NC(=O)[C@H](CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression",
+      "therapeutic_class": "26S Proteasome Inhibitor",
+      "primary_target": "PSMB5",
+      "representation_type": "name",
+      "representation_value": "Bortezomib"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "NCI-H3122",
+      "target_drugs": [
+        "Crizotinib",
+        "Bortezomib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Contrast targeted ALK fusion inhibition via Xalkori (ln_ic50=-1.98) vs proteasome inhibition via Bortezomib (ln_ic50=1.86) in NCI-H3122.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "crizotinib",
+      "sensitive_ln_ic50": -1.9777,
+      "resistant_drug": "bortezomib",
+      "resistant_ln_ic50": 1.8609,
+      "mechanistic_contrast": "Crizotinib (Reversible ATP-competitive inhibitor of ALK, MET, and ROS1 receptor tyrosine kinases) vs Bortezomib (Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-044",
+    "task_type": "comparative",
+    "query": "Between Crizotinib and Velcade, which is more effective against 1240190?",
+    "query_template": "Between {drug1} and {drug2}, which is more effective against {cell}?",
+    "cell_line": {
+      "cell_line_name": "NCI-H3122",
+      "model_id": "SIDM00137",
+      "cosmic_id": 1240190,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "1240190",
+      "key_genomic_drivers": [
+        "EML4-ALK variant 1 (fusion)",
+        "ATM (VAF=1.0)",
+        "TP53 (VAF=0.99)",
+        "NF1 (VAF=0.97)",
+        "AKT1 (+1)"
+      ],
+      "biological_context": "Benchmark EML4-ALK rearranged lung adenocarcinoma displaying canonical clinical sensitivity to frontline ALK inhibitor Crizotinib.",
+      "sensitive_drug_key": "crizotinib",
+      "sensitive_drug_id": 1083,
+      "sensitive_ln_ic50": -1.9777,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 1.8609
+    },
+    "drug_1": {
+      "canonical_name": "Crizotinib",
+      "generic_synonym": "Xalkori",
+      "pubchem_cid": 11626560,
+      "chembl_id": "CHEMBL601719",
+      "drug_id": 1083,
+      "smiles": "C[C@H](C1=C(C=CC(=C1Cl)F)Cl)OC2=C(N=CC(=C2)C3=CN(N=C3)C4CCNCC4)N",
+      "moa": "Reversible ATP-competitive inhibitor of ALK, MET, and ROS1 receptor tyrosine kinases",
+      "therapeutic_class": "ALK/MET/ROS1 Inhibitor",
+      "primary_target": "ALK, MET, ROS1",
+      "representation_type": "name",
+      "representation_value": "Crizotinib"
+    },
+    "drug_2": {
+      "canonical_name": "Bortezomib",
+      "generic_synonym": "Velcade",
+      "pubchem_cid": 387447,
+      "chembl_id": "CHEMBL325041",
+      "drug_id": 1191,
+      "smiles": "B([C@H](CC(C)C)NC(=O)[C@H](CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O",
+      "moa": "Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression",
+      "therapeutic_class": "26S Proteasome Inhibitor",
+      "primary_target": "PSMB5",
+      "representation_type": "synonym",
+      "representation_value": "Velcade"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "NCI-H3122",
+      "target_drugs": [
+        "Crizotinib",
+        "Bortezomib"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Determine whether Crizotinib outperforms Velcade in EML4-ALK rearranged COSMIC 1240190.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "crizotinib",
+      "sensitive_ln_ic50": -1.9777,
+      "resistant_drug": "bortezomib",
+      "resistant_ln_ic50": 1.8609,
+      "mechanistic_contrast": "Crizotinib (Reversible ATP-competitive inhibitor of ALK, MET, and ROS1 receptor tyrosine kinases) vs Bortezomib (Reversible 26S proteasome inhibitor leading to accumulation of polyubiquitinated pro-apoptotic proteins and NF-kB suppression)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-045",
+    "task_type": "comparative",
+    "query": "Compare the response of EMC-BAC-1 to EPZ5676 and BX795, and explain why the responses might differ.",
+    "query_template": "Compare the response of {cell} to {drug1} and {drug2}, and explain why the responses might differ.",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-1",
+      "model_id": "SIDM00048",
+      "cosmic_id": 1503369,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "EMC-BAC-1",
+      "key_genomic_drivers": [
+        "TSC2 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "CDK4 (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "LUAD model with STK11/TSC2 inactivation and chromatin state alterations, demonstrating heightened response to DOT1L inhibitor EPZ5676.",
+      "sensitive_drug_key": "epz5676",
+      "sensitive_drug_id": 1563,
+      "sensitive_ln_ic50": -2.7886,
+      "resistant_drug_key": "bx795",
+      "resistant_drug_id": 1037,
+      "resistant_ln_ic50": 1.8433
+    },
+    "drug_1": {
+      "canonical_name": "EPZ5676",
+      "generic_synonym": "Pinometostat",
+      "pubchem_cid": 57345410,
+      "chembl_id": "CHEMBL3414626",
+      "drug_id": 1563,
+      "smiles": "CC(C)N(C[C@@H]1[C@H]([C@H]([C@@H](O1)N2C=NC3=C(N=CN=C32)N)O)O)C4CC(C4)CCC5=NC6=C(N5)C=C(C=C6)C(C)(C)C",
+      "moa": "Selective S-adenosylmethionine (SAM)-competitive inhibitor of DOT1L histone H3K79 methyltransferase",
+      "therapeutic_class": "DOT1L Methyltransferase Inhibitor",
+      "primary_target": "DOT1L",
+      "representation_type": "name",
+      "representation_value": "EPZ5676"
+    },
+    "drug_2": {
+      "canonical_name": "BX795",
+      "generic_synonym": "BX-795",
+      "pubchem_cid": 10077147,
+      "chembl_id": "CHEMBL577784",
+      "drug_id": 1037,
+      "smiles": "C1CCN(C1)C(=O)NC2=CC=CC(=C2)NC3=NC=C(C(=N3)NCCCNC(=O)C4=CC=CS4)I",
+      "moa": "Dual inhibitor of 3-phosphoinositide-dependent kinase-1 (PDK1) and TBK1 / IKKepsilon kinases",
+      "therapeutic_class": "PDK1/TBK1 Kinase Inhibitor",
+      "primary_target": "PDPK1, TBK1",
+      "representation_type": "name",
+      "representation_value": "BX795"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "EMC-BAC-1",
+      "target_drugs": [
+        "EPZ5676",
+        "BX795"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Contrast DOT1L epigenetic methyltransferase inhibition via EPZ5676 (ln_ic50=-2.79) vs kinase inhibitor BX795 (ln_ic50=1.84) in STK11-mutant EMC-BAC-1.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "epz5676",
+      "sensitive_ln_ic50": -2.7886,
+      "resistant_drug": "bx795",
+      "resistant_ln_ic50": 1.8433,
+      "mechanistic_contrast": "EPZ5676 (Selective S-adenosylmethionine (SAM)-competitive inhibitor of DOT1L histone H3K79 methyltransferase) vs BX795 (Dual inhibitor of 3-phosphoinositide-dependent kinase-1 (PDK1) and TBK1 / IKKepsilon kinases)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-046",
+    "task_type": "comparative",
+    "query": "Between Pinometostat and CID 10077147, which is more effective against SIDM00048?",
+    "query_template": "Between {drug1} and {drug2}, which is more effective against {cell}?",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-1",
+      "model_id": "SIDM00048",
+      "cosmic_id": 1503369,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00048",
+      "key_genomic_drivers": [
+        "TSC2 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "CDK4 (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "LUAD model with STK11/TSC2 inactivation and chromatin state alterations, demonstrating heightened response to DOT1L inhibitor EPZ5676.",
+      "sensitive_drug_key": "epz5676",
+      "sensitive_drug_id": 1563,
+      "sensitive_ln_ic50": -2.7886,
+      "resistant_drug_key": "bx795",
+      "resistant_drug_id": 1037,
+      "resistant_ln_ic50": 1.8433
+    },
+    "drug_1": {
+      "canonical_name": "EPZ5676",
+      "generic_synonym": "Pinometostat",
+      "pubchem_cid": 57345410,
+      "chembl_id": "CHEMBL3414626",
+      "drug_id": 1563,
+      "smiles": "CC(C)N(C[C@@H]1[C@H]([C@H]([C@@H](O1)N2C=NC3=C(N=CN=C32)N)O)O)C4CC(C4)CCC5=NC6=C(N5)C=C(C=C6)C(C)(C)C",
+      "moa": "Selective S-adenosylmethionine (SAM)-competitive inhibitor of DOT1L histone H3K79 methyltransferase",
+      "therapeutic_class": "DOT1L Methyltransferase Inhibitor",
+      "primary_target": "DOT1L",
+      "representation_type": "synonym",
+      "representation_value": "Pinometostat"
+    },
+    "drug_2": {
+      "canonical_name": "BX795",
+      "generic_synonym": "BX-795",
+      "pubchem_cid": 10077147,
+      "chembl_id": "CHEMBL577784",
+      "drug_id": 1037,
+      "smiles": "C1CCN(C1)C(=O)NC2=CC=CC(=C2)NC3=NC=C(C(=N3)NCCCNC(=O)C4=CC=CS4)I",
+      "moa": "Dual inhibitor of 3-phosphoinositide-dependent kinase-1 (PDK1) and TBK1 / IKKepsilon kinases",
+      "therapeutic_class": "PDK1/TBK1 Kinase Inhibitor",
+      "primary_target": "PDPK1, TBK1",
+      "representation_type": "pubchem_id",
+      "representation_value": "CID 10077147"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "EMC-BAC-1",
+      "target_drugs": [
+        "EPZ5676",
+        "BX795"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Compare Pinometostat with PDK1/TBK1 inhibitor CID 10077147 in LUAD model SIDM00048.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "epz5676",
+      "sensitive_ln_ic50": -2.7886,
+      "resistant_drug": "bx795",
+      "resistant_ln_ic50": 1.8433,
+      "mechanistic_contrast": "EPZ5676 (Selective S-adenosylmethionine (SAM)-competitive inhibitor of DOT1L histone H3K79 methyltransferase) vs BX795 (Dual inhibitor of 3-phosphoinositide-dependent kinase-1 (PDK1) and TBK1 / IKKepsilon kinases)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-047",
+    "task_type": "comparative",
+    "query": "Compare the response of EMC-BAC-2 to AZD5582 and VE821, and explain why the responses might differ.",
+    "query_template": "Compare the response of {cell} to {drug1} and {drug2}, and explain why the responses might differ.",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-2",
+      "model_id": "SIDM00047",
+      "cosmic_id": 1503370,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "EMC-BAC-2",
+      "key_genomic_drivers": [
+        "KRAS (VAF=1.0)",
+        "MAP2K1 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "ERBB2 (+2)",
+        "NF1 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive dual MAPK-altered (KRAS/MAP2K1) lung carcinoma susceptible to IAP degradation and TNF-mediated apoptosis via AZD5582.",
+      "sensitive_drug_key": "azd5582",
+      "sensitive_drug_id": 1617,
+      "sensitive_ln_ic50": -2.3208,
+      "resistant_drug_key": "ve821",
+      "resistant_drug_id": 2111,
+      "resistant_ln_ic50": 1.2643
+    },
+    "drug_1": {
+      "canonical_name": "AZD5582",
+      "generic_synonym": "AZD-5582",
+      "pubchem_cid": 49847690,
+      "chembl_id": "CHEMBL3108827",
+      "drug_id": 1617,
+      "smiles": "C[C@@H](C(=O)N[C@@H](C1CCCCC1)C(=O)N2CCC[C@H]2C(=O)N[C@@H]3[C@@H](CC4=CC=CC=C34)OCC#CC#CCO[C@@H]5CC6=CC=CC=C6[C@@H]5NC(=O)[C@@H]7CCCN7C(=O)[C@H](C8CCCCC8)NC(=O)[C@H](C)NC)NC",
+      "moa": "Dimeric Smac mimetic / IAP antagonist inducing rapid degradation of cIAP1/cIAP2 and XIAP, triggering caspase-8 activation",
+      "therapeutic_class": "Smac Mimetic / IAP Antagonist",
+      "primary_target": "BIRC2, BIRC3, XIAP",
+      "representation_type": "name",
+      "representation_value": "AZD5582"
+    },
+    "drug_2": {
+      "canonical_name": "VE821",
+      "generic_synonym": "VE-821",
+      "pubchem_cid": 51000408,
+      "chembl_id": "CHEMBL1766779",
+      "drug_id": 2111,
+      "smiles": "CS(=O)(=O)C1=CC=C(C=C1)C2=CN=C(C(=N2)C(=O)NC3=CC=CC=C3)N",
+      "moa": "Potent, selective ATP-competitive inhibitor of ATR kinase, sensitizing cancer cells to replication fork collapse",
+      "therapeutic_class": "ATR Kinase Inhibitor",
+      "primary_target": "ATR",
+      "representation_type": "name",
+      "representation_value": "VE821"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "EMC-BAC-2",
+      "target_drugs": [
+        "AZD5582",
+        "VE821"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Contrast IAP antagonism / apoptosis induction via AZD5582 (ln_ic50=-2.32) vs ATR kinase inhibition via VE821 (ln_ic50=1.26) in MAPK-driven EMC-BAC-2.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "azd5582",
+      "sensitive_ln_ic50": -2.3208,
+      "resistant_drug": "ve821",
+      "resistant_ln_ic50": 1.2643,
+      "mechanistic_contrast": "AZD5582 (Dimeric Smac mimetic / IAP antagonist inducing rapid degradation of cIAP1/cIAP2 and XIAP, triggering caspase-8 activation) vs VE821 (Potent, selective ATP-competitive inhibitor of ATR kinase, sensitizing cancer cells to replication fork collapse)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-048",
+    "task_type": "comparative",
+    "query": "Between CHEMBL3108827 and VE-821, which is more effective against 1503370?",
+    "query_template": "Between {drug1} and {drug2}, which is more effective against {cell}?",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-2",
+      "model_id": "SIDM00047",
+      "cosmic_id": 1503370,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "1503370",
+      "key_genomic_drivers": [
+        "KRAS (VAF=1.0)",
+        "MAP2K1 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "ERBB2 (+2)",
+        "NF1 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive dual MAPK-altered (KRAS/MAP2K1) lung carcinoma susceptible to IAP degradation and TNF-mediated apoptosis via AZD5582.",
+      "sensitive_drug_key": "azd5582",
+      "sensitive_drug_id": 1617,
+      "sensitive_ln_ic50": -2.3208,
+      "resistant_drug_key": "ve821",
+      "resistant_drug_id": 2111,
+      "resistant_ln_ic50": 1.2643
+    },
+    "drug_1": {
+      "canonical_name": "AZD5582",
+      "generic_synonym": "AZD-5582",
+      "pubchem_cid": 49847690,
+      "chembl_id": "CHEMBL3108827",
+      "drug_id": 1617,
+      "smiles": "C[C@@H](C(=O)N[C@@H](C1CCCCC1)C(=O)N2CCC[C@H]2C(=O)N[C@@H]3[C@@H](CC4=CC=CC=C34)OCC#CC#CCO[C@@H]5CC6=CC=CC=C6[C@@H]5NC(=O)[C@@H]7CCCN7C(=O)[C@H](C8CCCCC8)NC(=O)[C@H](C)NC)NC",
+      "moa": "Dimeric Smac mimetic / IAP antagonist inducing rapid degradation of cIAP1/cIAP2 and XIAP, triggering caspase-8 activation",
+      "therapeutic_class": "Smac Mimetic / IAP Antagonist",
+      "primary_target": "BIRC2, BIRC3, XIAP",
+      "representation_type": "chembl_id",
+      "representation_value": "CHEMBL3108827"
+    },
+    "drug_2": {
+      "canonical_name": "VE821",
+      "generic_synonym": "VE-821",
+      "pubchem_cid": 51000408,
+      "chembl_id": "CHEMBL1766779",
+      "drug_id": 2111,
+      "smiles": "CS(=O)(=O)C1=CC=C(C=C1)C2=CN=C(C(=N2)C(=O)NC3=CC=CC=C3)N",
+      "moa": "Potent, selective ATP-competitive inhibitor of ATR kinase, sensitizing cancer cells to replication fork collapse",
+      "therapeutic_class": "ATR Kinase Inhibitor",
+      "primary_target": "ATR",
+      "representation_type": "synonym",
+      "representation_value": "VE-821"
+    },
+    "expected_pipeline_action": {
+      "pipeline_mode": "comparative",
+      "target_cell_line": "EMC-BAC-2",
+      "target_drugs": [
+        "AZD5582",
+        "VE821"
+      ],
+      "requires_screening": false
+    },
+    "ground_truth_context": {
+      "description": "Compare Smac mimetic CHEMBL3108827 against ATR inhibitor VE-821 in ERBB2-amplified COSMIC 1503370.",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "sensitive_drug": "azd5582",
+      "sensitive_ln_ic50": -2.3208,
+      "resistant_drug": "ve821",
+      "resistant_ln_ic50": 1.2643,
+      "mechanistic_contrast": "AZD5582 (Dimeric Smac mimetic / IAP antagonist inducing rapid degradation of cIAP1/cIAP2 and XIAP, triggering caspase-8 activation) vs VE821 (Potent, selective ATP-competitive inhibitor of ATR kinase, sensitizing cancer cells to replication fork collapse)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-049",
+    "task_type": "recommendation",
+    "query": "Recommend a drug for VMRC-LCD.",
+    "query_template": "Recommend a drug for {cell}.",
+    "cell_line": {
+      "cell_line_name": "VMRC-LCD",
+      "model_id": "SIDM00320",
+      "cosmic_id": 713869,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "VMRC-LCD",
+      "key_genomic_drivers": [
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)",
+        "PIK3CA (VAF=1.0)",
+        "CDK4 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive lung adenocarcinoma with co-mutant STK11/TP53/PIK3CA and CDK4 amplification, driving dependency on mitotic regulators.",
+      "sensitive_drug_key": "alisertib",
+      "sensitive_drug_id": 1051,
+      "sensitive_ln_ic50": -1.0755,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 3.8022
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "VMRC-LCD",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Screen catalog compounds for aggressive triple-mutant LUAD line VMRC-LCD (expected top candidate: Alisertib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "alisertib",
+      "expected_top_ln_ic50": -1.0755,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-050",
+    "task_type": "recommendation",
+    "query": "Recommend a drug for SW1573.",
+    "query_template": "Recommend a drug for {cell}.",
+    "cell_line": {
+      "cell_line_name": "SW1573",
+      "model_id": "SIDM01163",
+      "cosmic_id": 724878,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "SW1573",
+      "key_genomic_drivers": [
+        "KRAS G12C (VAF=0.85)",
+        "CTNNB1 (VAF=0.64)",
+        "ATM (VAF=0.53)",
+        "CDKN2A (-2)",
+        "SMAD4 (-2)"
+      ],
+      "biological_context": "Canonical KRAS G12C mutant LUAD line; downstream MAPK activation bypasses EGFR/HER2 blockade causing intrinsic Lapatinib resistance.",
+      "sensitive_drug_key": "gw441756",
+      "sensitive_drug_id": 1023,
+      "sensitive_ln_ic50": -0.9119,
+      "resistant_drug_key": "lapatinib",
+      "resistant_drug_id": 1558,
+      "resistant_ln_ic50": 2.8884
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "SW1573",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Screen catalog compounds for KRAS G12C mutant LUAD line SW1573 (expected top candidate: GW441756).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "gw441756",
+      "expected_top_ln_ic50": -0.9119,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-051",
+    "task_type": "recommendation",
+    "query": "Recommend a drug for KNS-62.",
+    "query_template": "Recommend a drug for {cell}.",
+    "cell_line": {
+      "cell_line_name": "KNS-62",
+      "model_id": "SIDM00606",
+      "cosmic_id": 753569,
+      "tissue": "lung",
+      "cancer_type": "LUSC",
+      "representation_type": "name",
+      "representation_value": "KNS-62",
+      "key_genomic_drivers": [
+        "ATM (VAF=1.0)",
+        "CDKN2A (VAF=1.0)",
+        "RB1 (VAF=1.0)",
+        "EGFR (+2)",
+        "PIK3CA (+2)"
+      ],
+      "biological_context": "Squamous lung carcinoma with high-level PIK3CA amplification driving hyperactive Akt survival signaling and marked sensitivity to Uprosertib.",
+      "sensitive_drug_key": "uprosertib",
+      "sensitive_drug_id": 1553,
+      "sensitive_ln_ic50": -1.729,
+      "resistant_drug_key": "sabutoclax",
+      "resistant_drug_id": 1849,
+      "resistant_ln_ic50": 1.9488
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "KNS-62",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Screen catalog compounds for PIK3CA/EGFR amplified LUSC line KNS-62 (expected top candidate: Uprosertib).",
+      "cancer_type": "LUSC",
+      "tissue": "lung",
+      "expected_top_candidate": "uprosertib",
+      "expected_top_ln_ic50": -1.729,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-052",
+    "task_type": "recommendation",
+    "query": "Recommend a drug for LC-2-ad.",
+    "query_template": "Recommend a drug for {cell}.",
+    "cell_line": {
+      "cell_line_name": "LC-2-ad",
+      "model_id": "SIDM00297",
+      "cosmic_id": 907786,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "LC-2-ad",
+      "key_genomic_drivers": [
+        "CCDC6-RET (fusion)",
+        "ATM (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "MYC (+2)",
+        "EGFR (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "CCDC6-RET fusion-driven LUAD with concurrent JAK2 alteration, conferring pathway vulnerability to Ruxolitinib over antimetabolites.",
+      "sensitive_drug_key": "ruxolitinib",
+      "sensitive_drug_id": 1507,
+      "sensitive_ln_ic50": -1.6773,
+      "resistant_drug_key": "methotrexate",
+      "resistant_drug_id": 1008,
+      "resistant_ln_ic50": 0.9595
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "LC-2-ad",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Screen catalog compounds for CCDC6-RET rearranged LUAD line LC-2-ad (expected top candidate: Ruxolitinib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "ruxolitinib",
+      "expected_top_ln_ic50": -1.6773,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-053",
+    "task_type": "recommendation",
+    "query": "Recommend a drug for NCI-H1993.",
+    "query_template": "Recommend a drug for {cell}.",
+    "cell_line": {
+      "cell_line_name": "NCI-H1993",
+      "model_id": "SIDM00758",
+      "cosmic_id": 908476,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "NCI-H1993",
+      "key_genomic_drivers": [
+        "MET (+2)",
+        "CDK4 (+2)",
+        "ATM (+2)",
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)"
+      ],
+      "biological_context": "Gold-standard high-level MET amplified lung adenocarcinoma with constitutive MET activation, exhibiting profound sensitivity to Savolitinib.",
+      "sensitive_drug_key": "savolitinib",
+      "sensitive_drug_id": 1936,
+      "sensitive_ln_ic50": -5.2236,
+      "resistant_drug_key": "wiki4",
+      "resistant_drug_id": 1940,
+      "resistant_ln_ic50": 1.5319
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "NCI-H1993",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Screen catalog compounds for MET-amplified LUAD cell line NCI-H1993 (expected top candidate: Savolitinib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "savolitinib",
+      "expected_top_ln_ic50": -5.2236,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-054",
+    "task_type": "recommendation",
+    "query": "Recommend a drug for NCI-H3122.",
+    "query_template": "Recommend a drug for {cell}.",
+    "cell_line": {
+      "cell_line_name": "NCI-H3122",
+      "model_id": "SIDM00137",
+      "cosmic_id": 1240190,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "NCI-H3122",
+      "key_genomic_drivers": [
+        "EML4-ALK variant 1 (fusion)",
+        "ATM (VAF=1.0)",
+        "TP53 (VAF=0.99)",
+        "NF1 (VAF=0.97)",
+        "AKT1 (+1)"
+      ],
+      "biological_context": "Benchmark EML4-ALK rearranged lung adenocarcinoma displaying canonical clinical sensitivity to frontline ALK inhibitor Crizotinib.",
+      "sensitive_drug_key": "crizotinib",
+      "sensitive_drug_id": 1083,
+      "sensitive_ln_ic50": -1.9777,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 1.8609
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "NCI-H3122",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Screen catalog compounds for EML4-ALK fusion lung line NCI-H3122 (expected top candidate: Crizotinib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "crizotinib",
+      "expected_top_ln_ic50": -1.9777,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-055",
+    "task_type": "recommendation",
+    "query": "Recommend a drug for SIDM00048.",
+    "query_template": "Recommend a drug for {cell}.",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-1",
+      "model_id": "SIDM00048",
+      "cosmic_id": 1503369,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00048",
+      "key_genomic_drivers": [
+        "TSC2 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "CDK4 (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "LUAD model with STK11/TSC2 inactivation and chromatin state alterations, demonstrating heightened response to DOT1L inhibitor EPZ5676.",
+      "sensitive_drug_key": "epz5676",
+      "sensitive_drug_id": 1563,
+      "sensitive_ln_ic50": -2.7886,
+      "resistant_drug_key": "bx795",
+      "resistant_drug_id": 1037,
+      "resistant_ln_ic50": 1.8433
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "EMC-BAC-1",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Screen therapies for STK11/TSC2 mutated lung adenocarcinoma model SIDM00048 (expected top candidate: EPZ5676).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "epz5676",
+      "expected_top_ln_ic50": -2.7886,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-056",
+    "task_type": "recommendation",
+    "query": "Recommend a drug for 1503370.",
+    "query_template": "Recommend a drug for {cell}.",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-2",
+      "model_id": "SIDM00047",
+      "cosmic_id": 1503370,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "1503370",
+      "key_genomic_drivers": [
+        "KRAS (VAF=1.0)",
+        "MAP2K1 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "ERBB2 (+2)",
+        "NF1 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive dual MAPK-altered (KRAS/MAP2K1) lung carcinoma susceptible to IAP degradation and TNF-mediated apoptosis via AZD5582.",
+      "sensitive_drug_key": "azd5582",
+      "sensitive_drug_id": 1617,
+      "sensitive_ln_ic50": -2.3208,
+      "resistant_drug_key": "ve821",
+      "resistant_drug_id": 2111,
+      "resistant_ln_ic50": 1.2643
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "EMC-BAC-2",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Screen therapies for dual MAPK-driven lung carcinoma COSMIC 1503370 (expected top candidate: AZD5582).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "azd5582",
+      "expected_top_ln_ic50": -2.3208,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-057",
+    "task_type": "recommendation",
+    "query": "Which drug is highly likely to work for 713869?",
+    "query_template": "Which drug is highly likely to work for {cell}?",
+    "cell_line": {
+      "cell_line_name": "VMRC-LCD",
+      "model_id": "SIDM00320",
+      "cosmic_id": 713869,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "713869",
+      "key_genomic_drivers": [
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)",
+        "PIK3CA (VAF=1.0)",
+        "CDK4 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive lung adenocarcinoma with co-mutant STK11/TP53/PIK3CA and CDK4 amplification, driving dependency on mitotic regulators.",
+      "sensitive_drug_key": "alisertib",
+      "sensitive_drug_id": 1051,
+      "sensitive_ln_ic50": -1.0755,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 3.8022
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "VMRC-LCD",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Identify most potent therapy for multidrug-resistant COSMIC 713869 (expected top candidate: Alisertib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "alisertib",
+      "expected_top_ln_ic50": -1.0755,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-058",
+    "task_type": "recommendation",
+    "query": "Which drug is highly likely to work for 724878?",
+    "query_template": "Which drug is highly likely to work for {cell}?",
+    "cell_line": {
+      "cell_line_name": "SW1573",
+      "model_id": "SIDM01163",
+      "cosmic_id": 724878,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "cosmic_id",
+      "representation_value": "724878",
+      "key_genomic_drivers": [
+        "KRAS G12C (VAF=0.85)",
+        "CTNNB1 (VAF=0.64)",
+        "ATM (VAF=0.53)",
+        "CDKN2A (-2)",
+        "SMAD4 (-2)"
+      ],
+      "biological_context": "Canonical KRAS G12C mutant LUAD line; downstream MAPK activation bypasses EGFR/HER2 blockade causing intrinsic Lapatinib resistance.",
+      "sensitive_drug_key": "gw441756",
+      "sensitive_drug_id": 1023,
+      "sensitive_ln_ic50": -0.9119,
+      "resistant_drug_key": "lapatinib",
+      "resistant_drug_id": 1558,
+      "resistant_ln_ic50": 2.8884
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "SW1573",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Identify top active compound for KRAS-mutant COSMIC 724878 (expected top candidate: GW441756).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "gw441756",
+      "expected_top_ln_ic50": -0.9119,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-059",
+    "task_type": "recommendation",
+    "query": "Which drug is highly likely to work for SIDM00606?",
+    "query_template": "Which drug is highly likely to work for {cell}?",
+    "cell_line": {
+      "cell_line_name": "KNS-62",
+      "model_id": "SIDM00606",
+      "cosmic_id": 753569,
+      "tissue": "lung",
+      "cancer_type": "LUSC",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00606",
+      "key_genomic_drivers": [
+        "ATM (VAF=1.0)",
+        "CDKN2A (VAF=1.0)",
+        "RB1 (VAF=1.0)",
+        "EGFR (+2)",
+        "PIK3CA (+2)"
+      ],
+      "biological_context": "Squamous lung carcinoma with high-level PIK3CA amplification driving hyperactive Akt survival signaling and marked sensitivity to Uprosertib.",
+      "sensitive_drug_key": "uprosertib",
+      "sensitive_drug_id": 1553,
+      "sensitive_ln_ic50": -1.729,
+      "resistant_drug_key": "sabutoclax",
+      "resistant_drug_id": 1849,
+      "resistant_ln_ic50": 1.9488
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "KNS-62",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Identify most potent compound for squamous lung line SIDM00606 (expected top candidate: Uprosertib).",
+      "cancer_type": "LUSC",
+      "tissue": "lung",
+      "expected_top_candidate": "uprosertib",
+      "expected_top_ln_ic50": -1.729,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-060",
+    "task_type": "recommendation",
+    "query": "Which drug is highly likely to work for SIDM00297?",
+    "query_template": "Which drug is highly likely to work for {cell}?",
+    "cell_line": {
+      "cell_line_name": "LC-2-ad",
+      "model_id": "SIDM00297",
+      "cosmic_id": 907786,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00297",
+      "key_genomic_drivers": [
+        "CCDC6-RET (fusion)",
+        "ATM (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "MYC (+2)",
+        "EGFR (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "CCDC6-RET fusion-driven LUAD with concurrent JAK2 alteration, conferring pathway vulnerability to Ruxolitinib over antimetabolites.",
+      "sensitive_drug_key": "ruxolitinib",
+      "sensitive_drug_id": 1507,
+      "sensitive_ln_ic50": -1.6773,
+      "resistant_drug_key": "methotrexate",
+      "resistant_drug_id": 1008,
+      "resistant_ln_ic50": 0.9595
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "LC-2-ad",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Identify top therapeutic option for RET-rearranged lung adenocarcinoma SIDM00297 (expected top candidate: Ruxolitinib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "ruxolitinib",
+      "expected_top_ln_ic50": -1.6773,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-061",
+    "task_type": "recommendation",
+    "query": "Which drug is highly likely to work for SIDM00758?",
+    "query_template": "Which drug is highly likely to work for {cell}?",
+    "cell_line": {
+      "cell_line_name": "NCI-H1993",
+      "model_id": "SIDM00758",
+      "cosmic_id": 908476,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00758",
+      "key_genomic_drivers": [
+        "MET (+2)",
+        "CDK4 (+2)",
+        "ATM (+2)",
+        "STK11 (VAF=1.0)",
+        "TP53 (VAF=1.0)"
+      ],
+      "biological_context": "Gold-standard high-level MET amplified lung adenocarcinoma with constitutive MET activation, exhibiting profound sensitivity to Savolitinib.",
+      "sensitive_drug_key": "savolitinib",
+      "sensitive_drug_id": 1936,
+      "sensitive_ln_ic50": -5.2236,
+      "resistant_drug_key": "wiki4",
+      "resistant_drug_id": 1940,
+      "resistant_ln_ic50": 1.5319
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "NCI-H1993",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Identify top targeted agent for MET-amplified model SIDM00758 (expected top candidate: Savolitinib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "savolitinib",
+      "expected_top_ln_ic50": -5.2236,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-062",
+    "task_type": "recommendation",
+    "query": "Which drug is highly likely to work for SIDM00137?",
+    "query_template": "Which drug is highly likely to work for {cell}?",
+    "cell_line": {
+      "cell_line_name": "NCI-H3122",
+      "model_id": "SIDM00137",
+      "cosmic_id": 1240190,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "model_id",
+      "representation_value": "SIDM00137",
+      "key_genomic_drivers": [
+        "EML4-ALK variant 1 (fusion)",
+        "ATM (VAF=1.0)",
+        "TP53 (VAF=0.99)",
+        "NF1 (VAF=0.97)",
+        "AKT1 (+1)"
+      ],
+      "biological_context": "Benchmark EML4-ALK rearranged lung adenocarcinoma displaying canonical clinical sensitivity to frontline ALK inhibitor Crizotinib.",
+      "sensitive_drug_key": "crizotinib",
+      "sensitive_drug_id": 1083,
+      "sensitive_ln_ic50": -1.9777,
+      "resistant_drug_key": "bortezomib",
+      "resistant_drug_id": 1191,
+      "resistant_ln_ic50": 1.8609
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "NCI-H3122",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Identify most likely therapeutic winner for ALK-dependent model SIDM00137 (expected top candidate: Crizotinib).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "crizotinib",
+      "expected_top_ln_ic50": -1.9777,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-063",
+    "task_type": "recommendation",
+    "query": "Which drug is highly likely to work for EMC-BAC-1?",
+    "query_template": "Which drug is highly likely to work for {cell}?",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-1",
+      "model_id": "SIDM00048",
+      "cosmic_id": 1503369,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "EMC-BAC-1",
+      "key_genomic_drivers": [
+        "TSC2 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "JAK2 (VAF=1.0)",
+        "CDK4 (+1)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "LUAD model with STK11/TSC2 inactivation and chromatin state alterations, demonstrating heightened response to DOT1L inhibitor EPZ5676.",
+      "sensitive_drug_key": "epz5676",
+      "sensitive_drug_id": 1563,
+      "sensitive_ln_ic50": -2.7886,
+      "resistant_drug_key": "bx795",
+      "resistant_drug_id": 1037,
+      "resistant_ln_ic50": 1.8433
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "EMC-BAC-1",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Identify highest potency compound for LKB1-deficient adenocarcinoma line EMC-BAC-1 (expected top candidate: EPZ5676).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "epz5676",
+      "expected_top_ln_ic50": -2.7886,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  },
+  {
+    "benchmark_id": "BENCH-064",
+    "task_type": "recommendation",
+    "query": "Which drug is highly likely to work for EMC-BAC-2?",
+    "query_template": "Which drug is highly likely to work for {cell}?",
+    "cell_line": {
+      "cell_line_name": "EMC-BAC-2",
+      "model_id": "SIDM00047",
+      "cosmic_id": 1503370,
+      "tissue": "lung",
+      "cancer_type": "LUAD",
+      "representation_type": "name",
+      "representation_value": "EMC-BAC-2",
+      "key_genomic_drivers": [
+        "KRAS (VAF=1.0)",
+        "MAP2K1 (VAF=1.0)",
+        "STK11 (VAF=1.0)",
+        "ERBB2 (+2)",
+        "NF1 (+2)",
+        "CDKN2A (-2)"
+      ],
+      "biological_context": "Aggressive dual MAPK-altered (KRAS/MAP2K1) lung carcinoma susceptible to IAP degradation and TNF-mediated apoptosis via AZD5582.",
+      "sensitive_drug_key": "azd5582",
+      "sensitive_drug_id": 1617,
+      "sensitive_ln_ic50": -2.3208,
+      "resistant_drug_key": "ve821",
+      "resistant_drug_id": 2111,
+      "resistant_ln_ic50": 1.2643
+    },
+    "drug_1": null,
+    "drug_2": null,
+    "expected_pipeline_action": {
+      "pipeline_mode": "drug_recommendation",
+      "target_cell_line": "EMC-BAC-2",
+      "target_drugs": [
+        "ALL_CATALOG_DRUGS"
+      ],
+      "requires_screening": true
+    },
+    "ground_truth_context": {
+      "description": "Recommend most active drug candidate for MAPK-driven line EMC-BAC-2 (expected top candidate: AZD5582).",
+      "cancer_type": "LUAD",
+      "tissue": "lung",
+      "expected_top_candidate": "azd5582",
+      "expected_top_ln_ic50": -2.3208,
+      "recommendation_goal": "Top 3 highest potency compounds (lowest predicted IC50)"
+    }
+  }
+]

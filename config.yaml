@@ -1,0 +1,36 @@
+# ==============================================================================
+# Precision Oncology Multi-Agent Framework Configuration
+# ==============================================================================
+
+# LLM Service Configuration
+llm:
+  # Provider: 'ollama' (local) or 'gemini' (Google API)
+  # Default is local Ollama with Llama model fallback
+  provider: "ollama"
+
+  # Sampling temperature (0.0 = deterministic, 1.0 = creative)
+  temperature: 0.2
+
+  # Local Ollama Configuration
+  ollama:
+    base_url: "http://localhost:11434"
+    # Default model: llama3.2:1b (lightweight & fast for local inference)
+    model: "llama3.2:1b"
+
+  # Google Gemini API Configuration
+  gemini:
+    model: "gemini-1.5-flash"
+    api_key: ""  # Can also be set in .env or via GEMINI_API_KEY environment variable
+
+# Runtime and Debugging Options
+runtime:
+  # Verbose mode: When set to true, prints full prompts and agent responses to the terminal during LLM calls
+  verbose: false
+
+# Data and Asset Paths
+data:
+  cell_lines_path: "data/cell_lines.csv"
+  drug_smiles_path: "data/drug_smiles.csv"
+  checkpoints_dir: "data/checkpoints"
+  background_path: "data/background.npy"
+  input_transformation_path: "data/input_transformation.joblib"
